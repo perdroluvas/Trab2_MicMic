@@ -1,0 +1,25 @@
+<circuit version="1.1.0-SR1" rev="" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="0" >
+
+<item itemtype="Oscope" CircId="Oscope-1" mainComp="false" Show_id="false" Show_Val="false" Pos="44,128" rotation="0" hflip="1" vflip="1" label="Oscope-1" idLabPos="-90,-100" labelrot="0" valLabPos="-16,20" valLabRot="0" Basic_X="135 _px" Basic_Y="135 _px" BufferSize="600000" connectGnd="true" InputImped="10 MΩ" TimDiv="1000000000" TimPos="0,0,0,0," VolDiv="1,1,1,1," Tunnels=",,,," Trigger="4" Filter="0.1 V" AutoSC="4" Tracks="1" HideCh="false,false,false,false," VolPos="0,0,0,0," />
+
+<item itemtype="Resistor" CircId="Resistor-3" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-212,280" rotation="0" hflip="1" vflip="1" label="Resistor-3" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="10 kΩ" />
+
+<item itemtype="Rail" CircId="Rail-4" mainComp="false" ShowProp="Voltage" Show_id="false" Show_Val="true" Pos="-284,188" rotation="90" hflip="1" vflip="1" label="Rail-4" idLabPos="-5,-10" labelrot="-90" valLabPos="-12,6" valLabRot="-90" Voltage="5 V" />
+
+<item itemtype="MCU" CircId="mega328-5" mainComp="false" Show_id="true" Show_Val="false" Pos="-204,100" rotation="0" hflip="1" vflip="1" label="mega328-5" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" Frequency="8 MHz" Auto_Load="false" saveEepr="true" Logic_Symbol="true" Rst_enabled="false" Ext_Osc="false" Wdt_enabled="false" Clk_Out="false" MainMcu="true" SerialMon="-1" />
+
+<item itemtype="Clock" CircId="Clock-9" mainComp="false" Show_id="false" Show_Val="false" Pos="-116,28" rotation="0" hflip="1" vflip="1" label="Clock-9" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Out="true" Running="true" Voltage="5 V" Freq="1 kHz" Always_On="false" />
+
+<item itemtype="Node" CircId="Node-10" mainComp="false" Pos="-100,80" />
+
+<item itemtype="Connector" uid="Connector-2" startpinid="Rail-4-outnod" endpinid="Resistor-3-lPin" pointList="-284,204,-284,280,-228,280" />
+
+<item itemtype="Connector" uid="Connector-3" startpinid="Resistor-3-rPin" endpinid="mega328-5-PORTC6" pointList="-196,280,-140,280,-140,228,-156,228" />
+
+<item itemtype="Connector" uid="Connector-11" startpinid="Clock-9-outnod" endpinid="Node-10-1" pointList="-100,28,-100,80" />
+
+<item itemtype="Connector" uid="Connector-12" startpinid="mega328-5-PORTB0" endpinid="Node-10-0" pointList="-156,108,-156,80,-100,80" />
+
+<item itemtype="Connector" uid="Connector-13" startpinid="Node-10-2" endpinid="Oscope-1-Pin0" pointList="-100,80,-44,80" />
+
+</circuit>

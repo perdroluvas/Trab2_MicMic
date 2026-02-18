@@ -1,0 +1,1630 @@
+
+projeto.elf:     file format elf32-avr
+
+Sections:
+Idx Name          Size      VMA       LMA       File off  Algn
+  0 .data         00000000  00800100  00800100  00000ab6  2**0
+                  ALLOC, LOAD, DATA
+  1 .text         000000c2  00000000  00000000  000000b4  2**1
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+  2 .comment      0000002f  00000000  00000000  00000ab6  2**0
+                  CONTENTS, READONLY
+  3 .stack.descriptors.hdr 0000002a  00000000  00000000  00000ae5  2**0
+                  CONTENTS, READONLY
+  4 .debug_aranges 000000c0  00000000  00000000  00000b0f  2**0
+                  CONTENTS, READONLY, DEBUGGING
+  5 .debug_info   0000184c  00000000  00000000  00000bcf  2**0
+                  CONTENTS, READONLY, DEBUGGING
+  6 .debug_abbrev 00000832  00000000  00000000  0000241b  2**0
+                  CONTENTS, READONLY, DEBUGGING
+  7 .debug_line   000008af  00000000  00000000  00002c4d  2**0
+                  CONTENTS, READONLY, DEBUGGING
+  8 .debug_frame  00000234  00000000  00000000  000034fc  2**2
+                  CONTENTS, READONLY, DEBUGGING
+  9 .debug_str    0000022e  00000000  00000000  00003730  2**0
+                  CONTENTS, READONLY, DEBUGGING
+ 10 .debug_loc    00000a68  00000000  00000000  0000395e  2**0
+                  CONTENTS, READONLY, DEBUGGING
+ 11 .debug_ranges 000000b0  00000000  00000000  000043c6  2**0
+                  CONTENTS, READONLY, DEBUGGING
+ 12 .text         00000004  000009f4  000009f4  00000aa8  2**1
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 13 .note.gnu.avr.deviceinfo 00000040  00000000  00000000  00004478  2**2
+                  CONTENTS, READONLY, DEBUGGING
+ 14 .text.adc_init 00000028  00000896  00000896  0000094a  2**1
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 15 .text.adc_read 00000026  000008be  000008be  00000972  2**1
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 16 .text.tc1_modo_ctc 0000002a  00000842  00000842  000008f6  2**1
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 17 .text.tc1_modo_normal 0000002a  0000086c  0000086c  00000920  2**1
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 18 .text.tc1_modo_captura 00000022  000008e4  000008e4  00000998  2**1
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 19 .text.wdt_iniciar 00000016  0000099c  0000099c  00000a50  2**1
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 20 .text.wdt_desabilitar 0000001a  00000982  00000982  00000a36  2**1
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 21 .text.lcd_pulse 00000022  00000906  00000906  000009ba  2**1
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 22 .text.lcd_nibble 00000010  000009dc  000009dc  00000a90  2**1
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 23 .text.lcd_byte 00000036  000007b0  000007b0  00000864  2**1
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 24 .text.lcd_char 00000008  000009ec  000009ec  00000aa0  2**1
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 25 .text.lcd_str 0000002c  00000816  00000816  000008ca  2**1
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 26 .text.lcd_num 000000bc  00000524  00000524  000005d8  2**1
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 27 .text.lcd_cmd 0000001e  00000928  00000928  000009dc  2**1
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 28 .text.lcd_pos 00000014  000009c8  000009c8  00000a7c  2**1
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 29 .text.lcd_init 00000086  000005e0  000005e0  00000694  2**1
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 30 .text.__vector_11 0000001e  00000946  00000946  000009fa  2**1
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 31 .text.__vector_13 00000030  000007e6  000007e6  0000089a  2**1
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 32 .text.__vector_10 00000086  00000666  00000666  0000071a  2**1
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 33 .progmemx.data 000000ef  000000c2  000000c2  00000176  2**0
+                  CONTENTS, ALLOC, LOAD, READONLY, PROGMEMX
+ 34 .text.__vector_6 00000080  000006ec  000006ec  000007a0  2**1
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 35 .text.main    00000372  000001b2  000001b2  00000266  2**1
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 36 .bss.t_inicio.2036 00000002  00800100  00800100  00000ab6  2**0
+                  ALLOC
+ 37 .bss.estado.2035 00000001  00800108  00800108  00000ab6  2**0
+                  ALLOC
+ 38 .bss.cnt_manual 00000002  00800102  00800102  00000ab6  2**0
+                  ALLOC
+ 39 .bss.captura_ok 00000001  00800109  00800109  00000ab6  2**0
+                  ALLOC
+ 40 .bss.captura_pulsos 00000002  00800104  00800104  00000ab6  2**0
+                  ALLOC
+ 41 .bss.modo_tc1 00000001  0080010a  0080010a  00000ab6  2**0
+                  ALLOC
+ 42 .bss.valor_adc 00000002  00800106  00800106  00000ab6  2**0
+                  ALLOC
+ 43 .bss.flag_atualizar 00000001  0080010b  0080010b  00000ab6  2**0
+                  ALLOC
+ 44 .text.libgcc.div 00000044  0000076c  0000076c  00000820  2**1
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 45 .text.libgcc.mul 0000001e  00000964  00000964  00000a18  2**1
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 46 .text.__dummy_fini 00000002  000009fc  000009fc  00000ab0  2**1
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 47 .text.__dummy_funcs_on_exit 00000002  000009fe  000009fe  00000ab2  2**1
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 48 .text.__dummy_simulator_exit 00000002  00000a00  00000a00  00000ab4  2**1
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 49 .text.exit    00000016  000009b2  000009b2  00000a66  2**1
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 50 .text._Exit   00000004  000009f8  000009f8  00000aac  2**1
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+
+Disassembly of section .text:
+
+00000000 <__vectors>:
+   0:	0c 94 37 00 	jmp	0x6e	; 0x6e <__ctors_end>
+   4:	0c 94 fa 04 	jmp	0x9f4	; 0x9f4 <__bad_interrupt>
+   8:	0c 94 fa 04 	jmp	0x9f4	; 0x9f4 <__bad_interrupt>
+   c:	0c 94 fa 04 	jmp	0x9f4	; 0x9f4 <__bad_interrupt>
+  10:	0c 94 fa 04 	jmp	0x9f4	; 0x9f4 <__bad_interrupt>
+  14:	0c 94 fa 04 	jmp	0x9f4	; 0x9f4 <__bad_interrupt>
+  18:	0c 94 76 03 	jmp	0x6ec	; 0x6ec <__vector_6>
+  1c:	0c 94 fa 04 	jmp	0x9f4	; 0x9f4 <__bad_interrupt>
+  20:	0c 94 fa 04 	jmp	0x9f4	; 0x9f4 <__bad_interrupt>
+  24:	0c 94 fa 04 	jmp	0x9f4	; 0x9f4 <__bad_interrupt>
+  28:	0c 94 33 03 	jmp	0x666	; 0x666 <__vector_10>
+  2c:	0c 94 a3 04 	jmp	0x946	; 0x946 <__vector_11>
+  30:	0c 94 fa 04 	jmp	0x9f4	; 0x9f4 <__bad_interrupt>
+  34:	0c 94 f3 03 	jmp	0x7e6	; 0x7e6 <__vector_13>
+  38:	0c 94 fa 04 	jmp	0x9f4	; 0x9f4 <__bad_interrupt>
+  3c:	0c 94 fa 04 	jmp	0x9f4	; 0x9f4 <__bad_interrupt>
+  40:	0c 94 fa 04 	jmp	0x9f4	; 0x9f4 <__bad_interrupt>
+  44:	0c 94 fa 04 	jmp	0x9f4	; 0x9f4 <__bad_interrupt>
+  48:	0c 94 fa 04 	jmp	0x9f4	; 0x9f4 <__bad_interrupt>
+  4c:	0c 94 fa 04 	jmp	0x9f4	; 0x9f4 <__bad_interrupt>
+  50:	0c 94 fa 04 	jmp	0x9f4	; 0x9f4 <__bad_interrupt>
+  54:	0c 94 fa 04 	jmp	0x9f4	; 0x9f4 <__bad_interrupt>
+  58:	0c 94 fa 04 	jmp	0x9f4	; 0x9f4 <__bad_interrupt>
+  5c:	0c 94 fa 04 	jmp	0x9f4	; 0x9f4 <__bad_interrupt>
+  60:	0c 94 fa 04 	jmp	0x9f4	; 0x9f4 <__bad_interrupt>
+  64:	0c 94 fa 04 	jmp	0x9f4	; 0x9f4 <__bad_interrupt>
+
+00000068 <.dinit>:
+  68:	01 00       	.word	0x0001	; ????
+  6a:	01 0c       	add	r0, r1
+  6c:	80 00       	.word	0x0080	; ????
+
+0000006e <__ctors_end>:
+  6e:	11 24       	eor	r1, r1
+  70:	1f be       	out	0x3f, r1	; 63
+  72:	cf ef       	ldi	r28, 0xFF	; 255
+  74:	d8 e0       	ldi	r29, 0x08	; 8
+  76:	de bf       	out	0x3e, r29	; 62
+  78:	cd bf       	out	0x3d, r28	; 61
+
+0000007a <__do_copy_data>:
+  7a:	e8 e6       	ldi	r30, 0x68	; 104
+  7c:	f0 e0       	ldi	r31, 0x00	; 0
+  7e:	40 e0       	ldi	r20, 0x00	; 0
+  80:	17 c0       	rjmp	.+46     	; 0xb0 <__do_clear_bss+0x8>
+  82:	b5 91       	lpm	r27, Z+
+  84:	a5 91       	lpm	r26, Z+
+  86:	35 91       	lpm	r19, Z+
+  88:	25 91       	lpm	r18, Z+
+  8a:	05 91       	lpm	r16, Z+
+  8c:	07 fd       	sbrc	r16, 7
+  8e:	0c c0       	rjmp	.+24     	; 0xa8 <__do_clear_bss>
+  90:	95 91       	lpm	r25, Z+
+  92:	85 91       	lpm	r24, Z+
+  94:	ef 01       	movw	r28, r30
+  96:	f9 2f       	mov	r31, r25
+  98:	e8 2f       	mov	r30, r24
+  9a:	05 90       	lpm	r0, Z+
+  9c:	0d 92       	st	X+, r0
+  9e:	a2 17       	cp	r26, r18
+  a0:	b3 07       	cpc	r27, r19
+  a2:	d9 f7       	brne	.-10     	; 0x9a <__do_copy_data+0x20>
+  a4:	fe 01       	movw	r30, r28
+  a6:	04 c0       	rjmp	.+8      	; 0xb0 <__do_clear_bss+0x8>
+
+000000a8 <__do_clear_bss>:
+  a8:	1d 92       	st	X+, r1
+  aa:	a2 17       	cp	r26, r18
+  ac:	b3 07       	cpc	r27, r19
+  ae:	e1 f7       	brne	.-8      	; 0xa8 <__do_clear_bss>
+  b0:	ed 36       	cpi	r30, 0x6D	; 109
+  b2:	f4 07       	cpc	r31, r20
+  b4:	31 f7       	brne	.-52     	; 0x82 <__do_copy_data+0x8>
+  b6:	0e 94 d9 00 	call	0x1b2	; 0x1b2 <main>
+  ba:	0c 94 d9 04 	jmp	0x9b2	; 0x9b2 <exit>
+
+000000be <_exit>:
+  be:	f8 94       	cli
+
+000000c0 <__stop_program>:
+  c0:	ff cf       	rjmp	.-2      	; 0xc0 <__stop_program>
+
+Disassembly of section .text:
+
+000009f4 <__bad_interrupt>:
+ 9f4:	0c 94 00 00 	jmp	0	; 0x0 <__TEXT_REGION_ORIGIN__>
+
+Disassembly of section .text.adc_init:
+
+00000896 <adc_init>:
+/* ======================== ADC ==================================== */
+
+static void adc_init(void)
+{
+    /* ADMUX: REFS1:0=01 (AVcc), MUX3:0=0000 (canal ADC0 = PC0) */
+    ADMUX  = 0b01000000;
+ 896:	80 e4       	ldi	r24, 0x40	; 64
+ 898:	80 93 7c 00 	sts	0x007C, r24	; 0x80007c <__TEXT_REGION_LENGTH__+0x7f807c>
+    /* ADCSRB: MUX5=0 e modo livre de gatilhos especiais */
+    ADCSRB = 0b00000000;
+ 89c:	10 92 7b 00 	sts	0x007B, r1	; 0x80007b <__TEXT_REGION_LENGTH__+0x7f807b>
+    /* ADCSRA: ADEN=1 (habilita), ADPS2:0=111 (prescaler 128 ? 125kHz) */
+    ADCSRA = 0b10000111;
+ 8a0:	ea e7       	ldi	r30, 0x7A	; 122
+ 8a2:	f0 e0       	ldi	r31, 0x00	; 0
+ 8a4:	87 e8       	ldi	r24, 0x87	; 135
+ 8a6:	80 83       	st	Z, r24
+    /* DIDR0: desabilita entrada digital em ADC0 (PC0) para uso analogico */
+    DIDR0  = 0b00000001;
+ 8a8:	81 e0       	ldi	r24, 0x01	; 1
+ 8aa:	80 93 7e 00 	sts	0x007E, r24	; 0x80007e <__TEXT_REGION_LENGTH__+0x7f807e>
+
+    /* Conversao dummy para estabilizar S/H e referencia no simulador */
+    ADCSRA = ADCSRA | 0b01000000;
+ 8ae:	80 81       	ld	r24, Z
+ 8b0:	80 64       	ori	r24, 0x40	; 64
+ 8b2:	80 83       	st	Z, r24
+    while (ADCSRA & 0b01000000);
+ 8b4:	80 91 7a 00 	lds	r24, 0x007A	; 0x80007a <__TEXT_REGION_LENGTH__+0x7f807a>
+ 8b8:	86 fd       	sbrc	r24, 6
+ 8ba:	fc cf       	rjmp	.-8      	; 0x8b4 <adc_init+0x1e>
+}
+ 8bc:	08 95       	ret
+
+Disassembly of section .text.adc_read:
+
+000008be <adc_read>:
+
+static uint16_t adc_read(void)
+{
+    /* Forca leitura do ADC0 em AVcc a cada amostragem */
+    ADMUX = (ADMUX & 0b11110000) | 0b00000000;
+ 8be:	ec e7       	ldi	r30, 0x7C	; 124
+ 8c0:	f0 e0       	ldi	r31, 0x00	; 0
+ 8c2:	80 81       	ld	r24, Z
+ 8c4:	80 7f       	andi	r24, 0xF0	; 240
+ 8c6:	80 83       	st	Z, r24
+    /* ADSC = bit 6: liga para iniciar, hardware desliga quando termina */
+    ADCSRA = ADCSRA | 0b01000000;    /* inicia conversao */
+ 8c8:	ea e7       	ldi	r30, 0x7A	; 122
+ 8ca:	f0 e0       	ldi	r31, 0x00	; 0
+ 8cc:	80 81       	ld	r24, Z
+ 8ce:	80 64       	ori	r24, 0x40	; 64
+ 8d0:	80 83       	st	Z, r24
+    while (ADCSRA & 0b01000000);     /* espera terminar */
+ 8d2:	80 91 7a 00 	lds	r24, 0x007A	; 0x80007a <__TEXT_REGION_LENGTH__+0x7f807a>
+ 8d6:	86 fd       	sbrc	r24, 6
+ 8d8:	fc cf       	rjmp	.-8      	; 0x8d2 <adc_read+0x14>
+    return ADC;
+ 8da:	80 91 78 00 	lds	r24, 0x0078	; 0x800078 <__TEXT_REGION_LENGTH__+0x7f8078>
+ 8de:	90 91 79 00 	lds	r25, 0x0079	; 0x800079 <__TEXT_REGION_LENGTH__+0x7f8079>
+}
+ 8e2:	08 95       	ret
+
+Disassembly of section .text.tc1_modo_ctc:
+
+00000842 <tc1_modo_ctc>:
+ * Baseado em tc1_ctc.c (aula)
+ */
+static void tc1_modo_ctc(void)
+{
+    /* TCCR1A: OC1A/OC1B desconectados, WGM11:10=00 */
+    TCCR1A = 0b00000000;
+ 842:	10 92 80 00 	sts	0x0080, r1	; 0x800080 <__TEXT_REGION_LENGTH__+0x7f8080>
+    /* TCCR1B: WGM13:12=01 (CTC), CS12:10=100 (prescaler=256) */
+    TCCR1B = 0b00001100;
+ 846:	8c e0       	ldi	r24, 0x0C	; 12
+ 848:	80 93 81 00 	sts	0x0081, r24	; 0x800081 <__TEXT_REGION_LENGTH__+0x7f8081>
+    /* Timer conta de 0 ate 62499 (62500 ticks = 1 segundo) */
+    OCR1A  = 62499;
+ 84c:	83 e2       	ldi	r24, 0x23	; 35
+ 84e:	94 ef       	ldi	r25, 0xF4	; 244
+ 850:	90 93 89 00 	sts	0x0089, r25	; 0x800089 <__TEXT_REGION_LENGTH__+0x7f8089>
+ 854:	80 93 88 00 	sts	0x0088, r24	; 0x800088 <__TEXT_REGION_LENGTH__+0x7f8088>
+    /* TIMSK1: OCIE1A=bit1 ? habilita interrupcao Compare Match A */
+    TIMSK1 = 0b00000010;
+ 858:	82 e0       	ldi	r24, 0x02	; 2
+ 85a:	80 93 6f 00 	sts	0x006F, r24	; 0x80006f <__TEXT_REGION_LENGTH__+0x7f806f>
+    TCNT1  = 0;
+ 85e:	10 92 85 00 	sts	0x0085, r1	; 0x800085 <__TEXT_REGION_LENGTH__+0x7f8085>
+ 862:	10 92 84 00 	sts	0x0084, r1	; 0x800084 <__TEXT_REGION_LENGTH__+0x7f8084>
+    modo_tc1 = 0;
+ 866:	10 92 0a 01 	sts	0x010A, r1	; 0x80010a <modo_tc1>
+ 86a:	08 95       	ret
+
+Disassembly of section .text.tc1_modo_normal:
+
+0000086c <tc1_modo_normal>:
+ * Baseado em tc1_normal.c (aula)
+ */
+static void tc1_modo_normal(void)
+{
+    /* TCCR1A: OC1A/OC1B desconectados, WGM11:10=00 */
+    TCCR1A = 0b00000000;
+ 86c:	10 92 80 00 	sts	0x0080, r1	; 0x800080 <__TEXT_REGION_LENGTH__+0x7f8080>
+    /* TCCR1B: WGM13:12=00 (Normal), CS12:10=011 (prescaler=64) */
+    TCCR1B = 0b00000011;
+ 870:	83 e0       	ldi	r24, 0x03	; 3
+ 872:	80 93 81 00 	sts	0x0081, r24	; 0x800081 <__TEXT_REGION_LENGTH__+0x7f8081>
+    /* TIMSK1: TOIE1=bit0 ? habilita interrupcao de overflow */
+    TIMSK1 = 0b00000001;
+ 876:	81 e0       	ldi	r24, 0x01	; 1
+ 878:	80 93 6f 00 	sts	0x006F, r24	; 0x80006f <__TEXT_REGION_LENGTH__+0x7f806f>
+    /* Preload: 65536 - 250 = 65286 ? overflow em 250 ticks = 1ms */
+    TCNT1  = 65286;
+ 87c:	26 e0       	ldi	r18, 0x06	; 6
+ 87e:	3f ef       	ldi	r19, 0xFF	; 255
+ 880:	30 93 85 00 	sts	0x0085, r19	; 0x800085 <__TEXT_REGION_LENGTH__+0x7f8085>
+ 884:	20 93 84 00 	sts	0x0084, r18	; 0x800084 <__TEXT_REGION_LENGTH__+0x7f8084>
+    cnt_manual = 0;
+ 888:	10 92 03 01 	sts	0x0103, r1	; 0x800103 <cnt_manual+0x1>
+ 88c:	10 92 02 01 	sts	0x0102, r1	; 0x800102 <cnt_manual>
+    modo_tc1 = 1;
+ 890:	80 93 0a 01 	sts	0x010A, r24	; 0x80010a <modo_tc1>
+ 894:	08 95       	ret
+
+Disassembly of section .text.tc1_modo_captura:
+
+000008e4 <tc1_modo_captura>:
+ * Baseado em tc1_captura.c (aula)
+ */
+static void tc1_modo_captura(void)
+{
+    /* TCCR1A: OC1A/OC1B desconectados */
+    TCCR1A = 0b00000000;
+ 8e4:	10 92 80 00 	sts	0x0080, r1	; 0x800080 <__TEXT_REGION_LENGTH__+0x7f8080>
+    /* TCCR1B: ICES1=0 (borda descida), CS12:10=010 (prescaler=8) */
+    TCCR1B = 0b00000010;
+ 8e8:	82 e0       	ldi	r24, 0x02	; 2
+ 8ea:	80 93 81 00 	sts	0x0081, r24	; 0x800081 <__TEXT_REGION_LENGTH__+0x7f8081>
+    /* TIMSK1: ICIE1=bit5 ? habilita interrupcao por captura */
+    TIMSK1 = 0b00100000;
+ 8ee:	90 e2       	ldi	r25, 0x20	; 32
+ 8f0:	90 93 6f 00 	sts	0x006F, r25	; 0x80006f <__TEXT_REGION_LENGTH__+0x7f806f>
+    TCNT1  = 0;
+ 8f4:	10 92 85 00 	sts	0x0085, r1	; 0x800085 <__TEXT_REGION_LENGTH__+0x7f8085>
+ 8f8:	10 92 84 00 	sts	0x0084, r1	; 0x800084 <__TEXT_REGION_LENGTH__+0x7f8084>
+    captura_ok = 0;
+ 8fc:	10 92 09 01 	sts	0x0109, r1	; 0x800109 <captura_ok>
+    modo_tc1 = 2;
+ 900:	80 93 0a 01 	sts	0x010A, r24	; 0x80010a <modo_tc1>
+ 904:	08 95       	ret
+
+Disassembly of section .text.wdt_iniciar:
+
+0000099c <wdt_iniciar>:
+ * WDE=1 + WDIE=1, WDP3:0=0111 ? timeout ~2s
+ * 1o estouro: ISR(WDT_vect)   2o estouro: reset
+ */
+static void wdt_iniciar(void)
+{
+    cli();
+ 99c:	f8 94       	cli
+    __asm__ __volatile__("wdr");
+ 99e:	a8 95       	wdr
+    /* Desbloqueia escrita: WDCE=bit4, WDE=bit3 ? 0b00011000 */
+    WDTCSR = WDTCSR | 0b00011000;
+ 9a0:	e0 e6       	ldi	r30, 0x60	; 96
+ 9a2:	f0 e0       	ldi	r31, 0x00	; 0
+ 9a4:	80 81       	ld	r24, Z
+ 9a6:	88 61       	ori	r24, 0x18	; 24
+ 9a8:	80 83       	st	Z, r24
+    /* WDIE=1, WDE=1, WDP=0111 (~2s) */
+    WDTCSR = 0b01001111;
+ 9aa:	8f e4       	ldi	r24, 0x4F	; 79
+ 9ac:	80 83       	st	Z, r24
+    sei();
+ 9ae:	78 94       	sei
+ 9b0:	08 95       	ret
+
+Disassembly of section .text.wdt_desabilitar:
+
+00000982 <wdt_desabilitar>:
+}
+
+static void wdt_desabilitar(void)
+{
+    cli();
+ 982:	f8 94       	cli
+    __asm__ __volatile__("wdr");
+ 984:	a8 95       	wdr
+    /* Limpa WDRF (bit 3) do MCUSR: AND com 0b11110111 */
+    MCUSR = MCUSR & 0b11110111;
+ 986:	84 b7       	in	r24, 0x34	; 52
+ 988:	87 7f       	andi	r24, 0xF7	; 247
+ 98a:	84 bf       	out	0x34, r24	; 52
+    /* Desbloqueia e desabilita */
+    WDTCSR = WDTCSR | 0b00011000;
+ 98c:	e0 e6       	ldi	r30, 0x60	; 96
+ 98e:	f0 e0       	ldi	r31, 0x00	; 0
+ 990:	80 81       	ld	r24, Z
+ 992:	88 61       	ori	r24, 0x18	; 24
+ 994:	80 83       	st	Z, r24
+    WDTCSR = 0b00000000;
+ 996:	10 82       	st	Z, r1
+    sei();
+ 998:	78 94       	sei
+ 99a:	08 95       	ret
+
+Disassembly of section .text.lcd_pulse:
+
+00000906 <lcd_pulse>:
+
+/* Pulso no pino Enable do LCD */
+static void lcd_pulse(void)
+{
+    /* EN = PC3 = bit 3: mascara = 0b00001000, inverso = 0b11110111 */
+    PORTC = PORTC | 0b00001000;    /* liga PC3 (EN = 1) */
+ 906:	88 b1       	in	r24, 0x08	; 8
+ 908:	88 60       	ori	r24, 0x08	; 8
+ 90a:	88 b9       	out	0x08, r24	; 8
+	#else
+		//round up by default
+		__ticks_dc = (uint32_t)(ceil(fabs(__tmp)));
+	#endif
+
+	__builtin_avr_delay_cycles(__ticks_dc);
+ 90c:	85 e0       	ldi	r24, 0x05	; 5
+ 90e:	8a 95       	dec	r24
+ 910:	f1 f7       	brne	.-4      	; 0x90e <lcd_pulse+0x8>
+ 912:	00 00       	nop
+    _delay_us(1);
+    PORTC = PORTC & 0b11110111;    /* desliga PC3 (EN = 0) */
+ 914:	88 b1       	in	r24, 0x08	; 8
+ 916:	87 7f       	andi	r24, 0xF7	; 247
+ 918:	88 b9       	out	0x08, r24	; 8
+ 91a:	8f e8       	ldi	r24, 0x8F	; 143
+ 91c:	91 e0       	ldi	r25, 0x01	; 1
+ 91e:	01 97       	sbiw	r24, 0x01	; 1
+ 920:	f1 f7       	brne	.-4      	; 0x91e <lcd_pulse+0x18>
+ 922:	00 c0       	rjmp	.+0      	; 0x924 <lcd_pulse+0x1e>
+ 924:	00 00       	nop
+ 926:	08 95       	ret
+
+Disassembly of section .text.lcd_nibble:
+
+000009dc <lcd_nibble>:
+}
+
+/* Envia um nibble (4 bits superiores) para o LCD via PD4-PD7 */
+static void lcd_nibble(uint8_t n)
+{
+    uint8_t bits_baixos = PORTD & 0b00001111;  /* preserva PD3~PD0 */
+ 9dc:	9b b1       	in	r25, 0x0b	; 11
+ 9de:	9f 70       	andi	r25, 0x0F	; 15
+    uint8_t bits_altos  = n     & 0b11110000;  /* pega os 4 bits do nibble */
+ 9e0:	80 7f       	andi	r24, 0xF0	; 240
+    PORTD = bits_baixos | bits_altos;           /* junta e escreve no PORTD */
+ 9e2:	89 2b       	or	r24, r25
+ 9e4:	8b b9       	out	0x0b, r24	; 11
+    lcd_pulse();
+ 9e6:	0e 94 83 04 	call	0x906	; 0x906 <lcd_pulse>
+ 9ea:	08 95       	ret
+
+Disassembly of section .text.lcd_byte:
+
+000007b0 <lcd_byte>:
+}
+
+/* Envia um byte completo ao LCD (dois nibbles) */
+/* rs=0: comando, rs=1: dado */
+static void lcd_byte(uint8_t b, uint8_t rs)
+{
+ 7b0:	cf 93       	push	r28
+ 7b2:	c8 2f       	mov	r28, r24
+    /* RS = PC2 = bit 2: mascara = 0b00000100, inverso = 0b11111011 */
+    if (rs)
+ 7b4:	66 23       	and	r22, r22
+ 7b6:	21 f0       	breq	.+8      	; 0x7c0 <lcd_byte+0x10>
+        PORTC = PORTC | 0b00000100;    /* RS = 1: modo dado */
+ 7b8:	88 b1       	in	r24, 0x08	; 8
+ 7ba:	84 60       	ori	r24, 0x04	; 4
+ 7bc:	88 b9       	out	0x08, r24	; 8
+ 7be:	03 c0       	rjmp	.+6      	; 0x7c6 <lcd_byte+0x16>
+    else
+        PORTC = PORTC & 0b11111011;    /* RS = 0: modo comando */
+ 7c0:	88 b1       	in	r24, 0x08	; 8
+ 7c2:	8b 7f       	andi	r24, 0xFB	; 251
+ 7c4:	88 b9       	out	0x08, r24	; 8
+
+    /* Envia nibble alto (bits 7-4), depois nibble baixo (bits 3-0 deslocados) */
+    lcd_nibble(b);
+ 7c6:	8c 2f       	mov	r24, r28
+ 7c8:	0e 94 ee 04 	call	0x9dc	; 0x9dc <lcd_nibble>
+    lcd_nibble(b << 4);
+ 7cc:	8c 2f       	mov	r24, r28
+ 7ce:	82 95       	swap	r24
+ 7d0:	80 7f       	andi	r24, 0xF0	; 240
+ 7d2:	0e 94 ee 04 	call	0x9dc	; 0x9dc <lcd_nibble>
+ 7d6:	87 ec       	ldi	r24, 0xC7	; 199
+ 7d8:	90 e0       	ldi	r25, 0x00	; 0
+ 7da:	01 97       	sbiw	r24, 0x01	; 1
+ 7dc:	f1 f7       	brne	.-4      	; 0x7da <lcd_byte+0x2a>
+ 7de:	00 c0       	rjmp	.+0      	; 0x7e0 <lcd_byte+0x30>
+ 7e0:	00 00       	nop
+    _delay_us(50);
+}
+ 7e2:	cf 91       	pop	r28
+ 7e4:	08 95       	ret
+
+Disassembly of section .text.lcd_char:
+
+000009ec <lcd_char>:
+{
+    lcd_byte(c, 0);
+    if (c <= 0x02) _delay_ms(2);  /* clear e home precisam de mais tempo */
+}
+
+static void lcd_char(char c)  { lcd_byte(c, 1); }
+ 9ec:	61 e0       	ldi	r22, 0x01	; 1
+ 9ee:	0e 94 d8 03 	call	0x7b0	; 0x7b0 <lcd_byte>
+ 9f2:	08 95       	ret
+
+Disassembly of section .text.lcd_str:
+
+00000816 <lcd_str>:
+
+static void lcd_str(const char *s)
+{
+ 816:	cf 92       	push	r12
+ 818:	df 92       	push	r13
+ 81a:	ef 92       	push	r14
+ 81c:	6b 01       	movw	r12, r22
+ 81e:	e8 2e       	mov	r14, r24
+    while (*s) lcd_char(*s++);
+ 820:	06 c0       	rjmp	.+12     	; 0x82e <lcd_str+0x18>
+ 822:	9f ef       	ldi	r25, 0xFF	; 255
+ 824:	c9 1a       	sub	r12, r25
+ 826:	d9 0a       	sbc	r13, r25
+ 828:	e9 0a       	sbc	r14, r25
+ 82a:	0e 94 f6 04 	call	0x9ec	; 0x9ec <lcd_char>
+ 82e:	f6 01       	movw	r30, r12
+ 830:	84 91       	lpm	r24, Z
+ 832:	e7 fc       	sbrc	r14, 7
+ 834:	80 81       	ld	r24, Z
+ 836:	81 11       	cpse	r24, r1
+ 838:	f4 cf       	rjmp	.-24     	; 0x822 <lcd_str+0xc>
+}
+ 83a:	ef 90       	pop	r14
+ 83c:	df 90       	pop	r13
+ 83e:	cf 90       	pop	r12
+ 840:	08 95       	ret
+
+Disassembly of section .text.lcd_num:
+
+00000524 <lcd_num>:
+    lcd_cmd(0x01);  /* 0b00000001: limpa display */
+}
+
+/* Exibe numero inteiro sem sinal no LCD */
+static void lcd_num(uint16_t n)
+{
+ 524:	0f 93       	push	r16
+ 526:	1f 93       	push	r17
+ 528:	cf 93       	push	r28
+ 52a:	df 93       	push	r29
+ 52c:	00 d0       	rcall	.+0      	; 0x52e <lcd_num+0xa>
+ 52e:	00 d0       	rcall	.+0      	; 0x530 <lcd_num+0xc>
+ 530:	00 d0       	rcall	.+0      	; 0x532 <lcd_num+0xe>
+ 532:	cd b7       	in	r28, 0x3d	; 61
+ 534:	de b7       	in	r29, 0x3e	; 62
+ 536:	ac 01       	movw	r20, r24
+    char buf[6];
+    int i = 0;
+    if (n == 0) { lcd_char('0'); return; }
+ 538:	89 2b       	or	r24, r25
+ 53a:	99 f5       	brne	.+102    	; 0x5a2 <lcd_num+0x7e>
+ 53c:	80 e3       	ldi	r24, 0x30	; 48
+ 53e:	0e 94 f6 04 	call	0x9ec	; 0x9ec <lcd_char>
+ 542:	43 c0       	rjmp	.+134    	; 0x5ca <lcd_num+0xa6>
+    while (n > 0) { buf[i++] = '0' + (n % 10); n /= 10; }
+ 544:	9a 01       	movw	r18, r20
+ 546:	ad ec       	ldi	r26, 0xCD	; 205
+ 548:	bc ec       	ldi	r27, 0xCC	; 204
+ 54a:	0e 94 b2 04 	call	0x964	; 0x964 <__umulhisi3>
+ 54e:	96 95       	lsr	r25
+ 550:	87 95       	ror	r24
+ 552:	96 95       	lsr	r25
+ 554:	87 95       	ror	r24
+ 556:	96 95       	lsr	r25
+ 558:	87 95       	ror	r24
+ 55a:	9c 01       	movw	r18, r24
+ 55c:	22 0f       	add	r18, r18
+ 55e:	33 1f       	adc	r19, r19
+ 560:	88 0f       	add	r24, r24
+ 562:	99 1f       	adc	r25, r25
+ 564:	88 0f       	add	r24, r24
+ 566:	99 1f       	adc	r25, r25
+ 568:	88 0f       	add	r24, r24
+ 56a:	99 1f       	adc	r25, r25
+ 56c:	82 0f       	add	r24, r18
+ 56e:	93 1f       	adc	r25, r19
+ 570:	9a 01       	movw	r18, r20
+ 572:	28 1b       	sub	r18, r24
+ 574:	39 0b       	sbc	r19, r25
+ 576:	c9 01       	movw	r24, r18
+ 578:	e1 e0       	ldi	r30, 0x01	; 1
+ 57a:	f0 e0       	ldi	r31, 0x00	; 0
+ 57c:	ec 0f       	add	r30, r28
+ 57e:	fd 1f       	adc	r31, r29
+ 580:	e0 0f       	add	r30, r16
+ 582:	f1 1f       	adc	r31, r17
+ 584:	80 5d       	subi	r24, 0xD0	; 208
+ 586:	80 83       	st	Z, r24
+ 588:	9a 01       	movw	r18, r20
+ 58a:	0e 94 b2 04 	call	0x964	; 0x964 <__umulhisi3>
+ 58e:	ac 01       	movw	r20, r24
+ 590:	56 95       	lsr	r21
+ 592:	47 95       	ror	r20
+ 594:	56 95       	lsr	r21
+ 596:	47 95       	ror	r20
+ 598:	56 95       	lsr	r21
+ 59a:	47 95       	ror	r20
+ 59c:	0f 5f       	subi	r16, 0xFF	; 255
+ 59e:	1f 4f       	sbci	r17, 0xFF	; 255
+ 5a0:	02 c0       	rjmp	.+4      	; 0x5a6 <lcd_num+0x82>
+ 5a2:	00 e0       	ldi	r16, 0x00	; 0
+ 5a4:	10 e0       	ldi	r17, 0x00	; 0
+ 5a6:	41 15       	cp	r20, r1
+ 5a8:	51 05       	cpc	r21, r1
+ 5aa:	61 f6       	brne	.-104    	; 0x544 <lcd_num+0x20>
+ 5ac:	0b c0       	rjmp	.+22     	; 0x5c4 <lcd_num+0xa0>
+    while (i > 0) lcd_char(buf[--i]);
+ 5ae:	01 50       	subi	r16, 0x01	; 1
+ 5b0:	11 09       	sbc	r17, r1
+ 5b2:	e1 e0       	ldi	r30, 0x01	; 1
+ 5b4:	f0 e0       	ldi	r31, 0x00	; 0
+ 5b6:	ec 0f       	add	r30, r28
+ 5b8:	fd 1f       	adc	r31, r29
+ 5ba:	e0 0f       	add	r30, r16
+ 5bc:	f1 1f       	adc	r31, r17
+ 5be:	80 81       	ld	r24, Z
+ 5c0:	0e 94 f6 04 	call	0x9ec	; 0x9ec <lcd_char>
+ 5c4:	10 16       	cp	r1, r16
+ 5c6:	11 06       	cpc	r1, r17
+ 5c8:	94 f3       	brlt	.-28     	; 0x5ae <lcd_num+0x8a>
+}
+ 5ca:	26 96       	adiw	r28, 0x06	; 6
+ 5cc:	0f b6       	in	r0, 0x3f	; 63
+ 5ce:	f8 94       	cli
+ 5d0:	de bf       	out	0x3e, r29	; 62
+ 5d2:	0f be       	out	0x3f, r0	; 63
+ 5d4:	cd bf       	out	0x3d, r28	; 61
+ 5d6:	df 91       	pop	r29
+ 5d8:	cf 91       	pop	r28
+ 5da:	1f 91       	pop	r17
+ 5dc:	0f 91       	pop	r16
+ 5de:	08 95       	ret
+
+Disassembly of section .text.lcd_cmd:
+
+00000928 <lcd_cmd>:
+    lcd_nibble(b << 4);
+    _delay_us(50);
+}
+
+static void lcd_cmd(uint8_t c)
+{
+ 928:	cf 93       	push	r28
+ 92a:	c8 2f       	mov	r28, r24
+    lcd_byte(c, 0);
+ 92c:	60 e0       	ldi	r22, 0x00	; 0
+ 92e:	0e 94 d8 03 	call	0x7b0	; 0x7b0 <lcd_byte>
+    if (c <= 0x02) _delay_ms(2);  /* clear e home precisam de mais tempo */
+ 932:	c3 30       	cpi	r28, 0x03	; 3
+ 934:	30 f4       	brcc	.+12     	; 0x942 <lcd_cmd+0x1a>
+	#else
+		//round up by default
+		__ticks_dc = (uint32_t)(ceil(fabs(__tmp)));
+	#endif
+
+	__builtin_avr_delay_cycles(__ticks_dc);
+ 936:	8f e3       	ldi	r24, 0x3F	; 63
+ 938:	9f e1       	ldi	r25, 0x1F	; 31
+ 93a:	01 97       	sbiw	r24, 0x01	; 1
+ 93c:	f1 f7       	brne	.-4      	; 0x93a <lcd_cmd+0x12>
+ 93e:	00 c0       	rjmp	.+0      	; 0x940 <lcd_cmd+0x18>
+ 940:	00 00       	nop
+}
+ 942:	cf 91       	pop	r28
+ 944:	08 95       	ret
+
+Disassembly of section .text.lcd_pos:
+
+000009c8 <lcd_pos>:
+static void lcd_pos(uint8_t lin, uint8_t col)
+{
+    /* Comando Set DDRAM Address: 0b10000000 | endereco */
+    /* Linha 0 = endereco 0x00, Linha 1 = endereco 0x40 */
+    uint8_t endereco_linha;
+    if (lin)
+ 9c8:	88 23       	and	r24, r24
+ 9ca:	11 f0       	breq	.+4      	; 0x9d0 <lcd_pos+0x8>
+        endereco_linha = 0b01000000;  /* linha 1 */
+ 9cc:	80 e4       	ldi	r24, 0x40	; 64
+ 9ce:	01 c0       	rjmp	.+2      	; 0x9d2 <lcd_pos+0xa>
+    else
+        endereco_linha = 0b00000000;  /* linha 0 */
+ 9d0:	80 e0       	ldi	r24, 0x00	; 0
+
+    lcd_cmd(0b10000000 | endereco_linha | col);
+ 9d2:	86 2b       	or	r24, r22
+ 9d4:	80 68       	ori	r24, 0x80	; 128
+ 9d6:	0e 94 94 04 	call	0x928	; 0x928 <lcd_cmd>
+ 9da:	08 95       	ret
+
+Disassembly of section .text.lcd_init:
+
+000005e0 <lcd_init>:
+
+/* Inicializa LCD em modo 4 bits, 2 linhas, 5x8 */
+static void lcd_init(void)
+{
+    /* PC2 (RS) e PC3 (EN) como saida: seta bits 2 e 3 do DDRC */
+    DDRC = DDRC | 0b00001100;
+ 5e0:	87 b1       	in	r24, 0x07	; 7
+ 5e2:	8c 60       	ori	r24, 0x0C	; 12
+ 5e4:	87 b9       	out	0x07, r24	; 7
+    /* PD4~PD7 como saida: seta bits 4-7 do DDRD */
+    DDRD = DDRD | 0b11110000;
+ 5e6:	8a b1       	in	r24, 0x0a	; 10
+ 5e8:	80 6f       	ori	r24, 0xF0	; 240
+ 5ea:	8a b9       	out	0x0a, r24	; 10
+ 5ec:	2f ef       	ldi	r18, 0xFF	; 255
+ 5ee:	80 e7       	ldi	r24, 0x70	; 112
+ 5f0:	92 e0       	ldi	r25, 0x02	; 2
+ 5f2:	21 50       	subi	r18, 0x01	; 1
+ 5f4:	80 40       	sbci	r24, 0x00	; 0
+ 5f6:	90 40       	sbci	r25, 0x00	; 0
+ 5f8:	e1 f7       	brne	.-8      	; 0x5f2 <lcd_init+0x12>
+ 5fa:	00 c0       	rjmp	.+0      	; 0x5fc <lcd_init+0x1c>
+ 5fc:	00 00       	nop
+
+    _delay_ms(50);
+
+    /* Sequencia de inicializacao (datasheet HD44780) */
+    PORTC = PORTC & 0b11111011;     /* RS = 0: modo comando */
+ 5fe:	88 b1       	in	r24, 0x08	; 8
+ 600:	8b 7f       	andi	r24, 0xFB	; 251
+ 602:	88 b9       	out	0x08, r24	; 8
+    lcd_nibble(0x30); _delay_ms(5);
+ 604:	80 e3       	ldi	r24, 0x30	; 48
+ 606:	0e 94 ee 04 	call	0x9dc	; 0x9dc <lcd_nibble>
+ 60a:	8f e1       	ldi	r24, 0x1F	; 31
+ 60c:	9e e4       	ldi	r25, 0x4E	; 78
+ 60e:	01 97       	sbiw	r24, 0x01	; 1
+ 610:	f1 f7       	brne	.-4      	; 0x60e <lcd_init+0x2e>
+ 612:	00 c0       	rjmp	.+0      	; 0x614 <lcd_init+0x34>
+ 614:	00 00       	nop
+    lcd_nibble(0x30); _delay_us(200);
+ 616:	80 e3       	ldi	r24, 0x30	; 48
+ 618:	0e 94 ee 04 	call	0x9dc	; 0x9dc <lcd_nibble>
+	#else
+		//round up by default
+		__ticks_dc = (uint32_t)(ceil(fabs(__tmp)));
+	#endif
+
+	__builtin_avr_delay_cycles(__ticks_dc);
+ 61c:	8f e1       	ldi	r24, 0x1F	; 31
+ 61e:	93 e0       	ldi	r25, 0x03	; 3
+ 620:	01 97       	sbiw	r24, 0x01	; 1
+ 622:	f1 f7       	brne	.-4      	; 0x620 <lcd_init+0x40>
+ 624:	00 c0       	rjmp	.+0      	; 0x626 <lcd_init+0x46>
+ 626:	00 00       	nop
+    lcd_nibble(0x30); _delay_us(200);
+ 628:	80 e3       	ldi	r24, 0x30	; 48
+ 62a:	0e 94 ee 04 	call	0x9dc	; 0x9dc <lcd_nibble>
+ 62e:	8f e1       	ldi	r24, 0x1F	; 31
+ 630:	93 e0       	ldi	r25, 0x03	; 3
+ 632:	01 97       	sbiw	r24, 0x01	; 1
+ 634:	f1 f7       	brne	.-4      	; 0x632 <lcd_init+0x52>
+ 636:	00 c0       	rjmp	.+0      	; 0x638 <lcd_init+0x58>
+ 638:	00 00       	nop
+    lcd_nibble(0x20); _delay_us(200);  /* muda para modo 4 bits */
+ 63a:	80 e2       	ldi	r24, 0x20	; 32
+ 63c:	0e 94 ee 04 	call	0x9dc	; 0x9dc <lcd_nibble>
+ 640:	8f e1       	ldi	r24, 0x1F	; 31
+ 642:	93 e0       	ldi	r25, 0x03	; 3
+ 644:	01 97       	sbiw	r24, 0x01	; 1
+ 646:	f1 f7       	brne	.-4      	; 0x644 <lcd_init+0x64>
+ 648:	00 c0       	rjmp	.+0      	; 0x64a <lcd_init+0x6a>
+ 64a:	00 00       	nop
+
+    lcd_cmd(0x28);  /* 0b00101000: 4 bits, 2 linhas, fonte 5x8 */
+ 64c:	88 e2       	ldi	r24, 0x28	; 40
+ 64e:	0e 94 94 04 	call	0x928	; 0x928 <lcd_cmd>
+    lcd_cmd(0x0C);  /* 0b00001100: display ON, cursor OFF */
+ 652:	8c e0       	ldi	r24, 0x0C	; 12
+ 654:	0e 94 94 04 	call	0x928	; 0x928 <lcd_cmd>
+    lcd_cmd(0x06);  /* 0b00000110: auto-incremento */
+ 658:	86 e0       	ldi	r24, 0x06	; 6
+ 65a:	0e 94 94 04 	call	0x928	; 0x928 <lcd_cmd>
+    lcd_cmd(0x01);  /* 0b00000001: limpa display */
+ 65e:	81 e0       	ldi	r24, 0x01	; 1
+ 660:	0e 94 94 04 	call	0x928	; 0x928 <lcd_cmd>
+ 664:	08 95       	ret
+
+Disassembly of section .text.__vector_11:
+
+00000946 <__vector_11>:
+
+/* ============== ISRs ============================================= */
+
+/* CTC: disparada a cada 1 segundo, sinaliza leitura do ADC */
+ISR(TIMER1_COMPA_vect)
+{
+ 946:	1f 92       	push	r1
+ 948:	0f 92       	push	r0
+ 94a:	0f b6       	in	r0, 0x3f	; 63
+ 94c:	0f 92       	push	r0
+ 94e:	11 24       	eor	r1, r1
+ 950:	8f 93       	push	r24
+    /* Apenas seta a flag - a leitura do ADC e feita no loop principal */
+    /* (evita loop bloqueante dentro da ISR, que pode travar no SimulIDE) */
+    flag_atualizar = 1;
+ 952:	81 e0       	ldi	r24, 0x01	; 1
+ 954:	80 93 0b 01 	sts	0x010B, r24	; 0x80010b <flag_atualizar>
+}
+ 958:	8f 91       	pop	r24
+ 95a:	0f 90       	pop	r0
+ 95c:	0f be       	out	0x3f, r0	; 63
+ 95e:	0f 90       	pop	r0
+ 960:	1f 90       	pop	r1
+ 962:	18 95       	reti
+
+Disassembly of section .text.__vector_13:
+
+000007e6 <__vector_13>:
+
+/* Normal: disparada a cada ~1ms, alterna buzzer */
+ISR(TIMER1_OVF_vect)
+{
+ 7e6:	1f 92       	push	r1
+ 7e8:	0f 92       	push	r0
+ 7ea:	0f b6       	in	r0, 0x3f	; 63
+ 7ec:	0f 92       	push	r0
+ 7ee:	11 24       	eor	r1, r1
+ 7f0:	8f 93       	push	r24
+ 7f2:	9f 93       	push	r25
+    TCNT1 = 65286;                     /* recarrega preload */
+ 7f4:	86 e0       	ldi	r24, 0x06	; 6
+ 7f6:	9f ef       	ldi	r25, 0xFF	; 255
+ 7f8:	90 93 85 00 	sts	0x0085, r25	; 0x800085 <__TEXT_REGION_LENGTH__+0x7f8085>
+ 7fc:	80 93 84 00 	sts	0x0084, r24	; 0x800084 <__TEXT_REGION_LENGTH__+0x7f8084>
+    /* XOR com 0b00000010 inverte somente PB1 (buzzer) */
+    PORTB = PORTB ^ 0b00000010;
+ 800:	95 b1       	in	r25, 0x05	; 5
+ 802:	82 e0       	ldi	r24, 0x02	; 2
+ 804:	89 27       	eor	r24, r25
+ 806:	85 b9       	out	0x05, r24	; 5
+}
+ 808:	9f 91       	pop	r25
+ 80a:	8f 91       	pop	r24
+ 80c:	0f 90       	pop	r0
+ 80e:	0f be       	out	0x3f, r0	; 63
+ 810:	0f 90       	pop	r0
+ 812:	1f 90       	pop	r1
+ 814:	18 95       	reti
+
+Disassembly of section .text.__vector_10:
+
+00000666 <__vector_10>:
+
+/* Captura: mede duracao do pulso no botao (ICP1) */
+ISR(TIMER1_CAPT_vect)
+{
+ 666:	1f 92       	push	r1
+ 668:	0f 92       	push	r0
+ 66a:	0f b6       	in	r0, 0x3f	; 63
+ 66c:	0f 92       	push	r0
+ 66e:	11 24       	eor	r1, r1
+ 670:	2f 93       	push	r18
+ 672:	3f 93       	push	r19
+ 674:	8f 93       	push	r24
+ 676:	9f 93       	push	r25
+ 678:	ef 93       	push	r30
+ 67a:	ff 93       	push	r31
+    static uint8_t  estado = 0;
+    static uint16_t t_inicio = 0;
+
+    /* ICES1 = bit 6 do TCCR1B: 0=borda descida, 1=borda subida */
+    if (estado == 0) {
+ 67c:	80 91 08 01 	lds	r24, 0x0108	; 0x800108 <estado.2035>
+ 680:	81 11       	cpse	r24, r1
+ 682:	11 c0       	rjmp	.+34     	; 0x6a6 <__vector_10+0x40>
+        t_inicio = ICR1;
+ 684:	80 91 86 00 	lds	r24, 0x0086	; 0x800086 <__TEXT_REGION_LENGTH__+0x7f8086>
+ 688:	90 91 87 00 	lds	r25, 0x0087	; 0x800087 <__TEXT_REGION_LENGTH__+0x7f8087>
+ 68c:	90 93 01 01 	sts	0x0101, r25	; 0x800101 <__DATA_REGION_ORIGIN__+0x1>
+ 690:	80 93 00 01 	sts	0x0100, r24	; 0x800100 <__DATA_REGION_ORIGIN__>
+        /* Liga ICES1: OR com 0b01000000 ? proxima captura = borda subida */
+        TCCR1B = TCCR1B | 0b01000000;
+ 694:	e1 e8       	ldi	r30, 0x81	; 129
+ 696:	f0 e0       	ldi	r31, 0x00	; 0
+ 698:	80 81       	ld	r24, Z
+ 69a:	80 64       	ori	r24, 0x40	; 64
+ 69c:	80 83       	st	Z, r24
+        estado = 1;
+ 69e:	81 e0       	ldi	r24, 0x01	; 1
+ 6a0:	80 93 08 01 	sts	0x0108, r24	; 0x800108 <estado.2035>
+ 6a4:	18 c0       	rjmp	.+48     	; 0x6d6 <__vector_10+0x70>
+    } else {
+        captura_pulsos = ICR1 - t_inicio;
+ 6a6:	80 91 86 00 	lds	r24, 0x0086	; 0x800086 <__TEXT_REGION_LENGTH__+0x7f8086>
+ 6aa:	90 91 87 00 	lds	r25, 0x0087	; 0x800087 <__TEXT_REGION_LENGTH__+0x7f8087>
+ 6ae:	20 91 00 01 	lds	r18, 0x0100	; 0x800100 <__DATA_REGION_ORIGIN__>
+ 6b2:	30 91 01 01 	lds	r19, 0x0101	; 0x800101 <__DATA_REGION_ORIGIN__+0x1>
+ 6b6:	82 1b       	sub	r24, r18
+ 6b8:	93 0b       	sbc	r25, r19
+ 6ba:	90 93 05 01 	sts	0x0105, r25	; 0x800105 <captura_pulsos+0x1>
+ 6be:	80 93 04 01 	sts	0x0104, r24	; 0x800104 <captura_pulsos>
+        captura_ok = 1;
+ 6c2:	81 e0       	ldi	r24, 0x01	; 1
+ 6c4:	80 93 09 01 	sts	0x0109, r24	; 0x800109 <captura_ok>
+        /* Desliga ICES1: AND com 0b10111111 ? proxima captura = borda descida */
+        TCCR1B = TCCR1B & 0b10111111;
+ 6c8:	e1 e8       	ldi	r30, 0x81	; 129
+ 6ca:	f0 e0       	ldi	r31, 0x00	; 0
+ 6cc:	80 81       	ld	r24, Z
+ 6ce:	8f 7b       	andi	r24, 0xBF	; 191
+ 6d0:	80 83       	st	Z, r24
+        estado = 0;
+ 6d2:	10 92 08 01 	sts	0x0108, r1	; 0x800108 <estado.2035>
+    }
+}
+ 6d6:	ff 91       	pop	r31
+ 6d8:	ef 91       	pop	r30
+ 6da:	9f 91       	pop	r25
+ 6dc:	8f 91       	pop	r24
+ 6de:	3f 91       	pop	r19
+ 6e0:	2f 91       	pop	r18
+ 6e2:	0f 90       	pop	r0
+ 6e4:	0f be       	out	0x3f, r0	; 63
+ 6e6:	0f 90       	pop	r0
+ 6e8:	1f 90       	pop	r1
+ 6ea:	18 95       	reti
+
+Disassembly of section .text.__vector_6:
+
+000006ec <__vector_6>:
+
+/* WDT: executada quando o sistema trava (wdr parou de ser chamado) */
+ISR(WDT_vect)
+{
+ 6ec:	1f 92       	push	r1
+ 6ee:	0f 92       	push	r0
+ 6f0:	0f b6       	in	r0, 0x3f	; 63
+ 6f2:	0f 92       	push	r0
+ 6f4:	11 24       	eor	r1, r1
+ 6f6:	2f 93       	push	r18
+ 6f8:	3f 93       	push	r19
+ 6fa:	4f 93       	push	r20
+ 6fc:	5f 93       	push	r21
+ 6fe:	6f 93       	push	r22
+ 700:	7f 93       	push	r23
+ 702:	8f 93       	push	r24
+ 704:	9f 93       	push	r25
+ 706:	af 93       	push	r26
+ 708:	bf 93       	push	r27
+ 70a:	ef 93       	push	r30
+ 70c:	ff 93       	push	r31
+    lcd_cmd(0x01);
+ 70e:	81 e0       	ldi	r24, 0x01	; 1
+ 710:	0e 94 94 04 	call	0x928	; 0x928 <lcd_cmd>
+    lcd_pos(0, 0);
+ 714:	60 e0       	ldi	r22, 0x00	; 0
+ 716:	80 e0       	ldi	r24, 0x00	; 0
+ 718:	0e 94 e4 04 	call	0x9c8	; 0x9c8 <lcd_pos>
+    lcd_str("ERRO! WDT RESET");
+ 71c:	62 ec       	ldi	r22, 0xC2	; 194
+ 71e:	70 e0       	ldi	r23, 0x00	; 0
+ 720:	80 e0       	ldi	r24, 0x00	; 0
+ 722:	0e 94 0b 04 	call	0x816	; 0x816 <lcd_str>
+    lcd_pos(1, 0);
+ 726:	60 e0       	ldi	r22, 0x00	; 0
+ 728:	81 e0       	ldi	r24, 0x01	; 1
+ 72a:	0e 94 e4 04 	call	0x9c8	; 0x9c8 <lcd_pos>
+    lcd_str("Reiniciando...");
+ 72e:	62 ed       	ldi	r22, 0xD2	; 210
+ 730:	70 e0       	ldi	r23, 0x00	; 0
+ 732:	80 e0       	ldi	r24, 0x00	; 0
+ 734:	0e 94 0b 04 	call	0x816	; 0x816 <lcd_str>
+	#else
+		//round up by default
+		__ticks_dc = (uint32_t)(ceil(fabs(__tmp)));
+	#endif
+
+	__builtin_avr_delay_cycles(__ticks_dc);
+ 738:	2f ef       	ldi	r18, 0xFF	; 255
+ 73a:	89 e6       	ldi	r24, 0x69	; 105
+ 73c:	98 e1       	ldi	r25, 0x18	; 24
+ 73e:	21 50       	subi	r18, 0x01	; 1
+ 740:	80 40       	sbci	r24, 0x00	; 0
+ 742:	90 40       	sbci	r25, 0x00	; 0
+ 744:	e1 f7       	brne	.-8      	; 0x73e <__vector_6+0x52>
+ 746:	00 c0       	rjmp	.+0      	; 0x748 <__vector_6+0x5c>
+ 748:	00 00       	nop
+    _delay_ms(500);
+}
+ 74a:	ff 91       	pop	r31
+ 74c:	ef 91       	pop	r30
+ 74e:	bf 91       	pop	r27
+ 750:	af 91       	pop	r26
+ 752:	9f 91       	pop	r25
+ 754:	8f 91       	pop	r24
+ 756:	7f 91       	pop	r23
+ 758:	6f 91       	pop	r22
+ 75a:	5f 91       	pop	r21
+ 75c:	4f 91       	pop	r20
+ 75e:	3f 91       	pop	r19
+ 760:	2f 91       	pop	r18
+ 762:	0f 90       	pop	r0
+ 764:	0f be       	out	0x3f, r0	; 63
+ 766:	0f 90       	pop	r0
+ 768:	1f 90       	pop	r1
+ 76a:	18 95       	reti
+
+Disassembly of section .text.main:
+
+000001b2 <main>:
+
+/* ======================== MAIN =================================== */
+
+int main(void)
+{
+    uint8_t causa_reset = MCUSR;
+ 1b2:	c4 b7       	in	r28, 0x34	; 52
+    uint8_t fallback_poll = 0;
+    MCUSR = 0;
+ 1b4:	14 be       	out	0x34, r1	; 52
+    wdt_desabilitar();
+ 1b6:	0e 94 c1 04 	call	0x982	; 0x982 <wdt_desabilitar>
+     *   PB2=1 (saida: LED verde)  PB3=1 (saida: LED vermelho)
+     *
+     * PORTB = 0b00000001
+     *   PB0=1 (pull-up interno ativado para o botao)
+     */
+    DDRB  = 0b00001110;
+ 1ba:	8e e0       	ldi	r24, 0x0E	; 14
+ 1bc:	84 b9       	out	0x04, r24	; 4
+    PORTB = 0b00000001;
+ 1be:	81 e0       	ldi	r24, 0x01	; 1
+ 1c0:	85 b9       	out	0x05, r24	; 5
+
+    lcd_init();
+ 1c2:	0e 94 f0 02 	call	0x5e0	; 0x5e0 <lcd_init>
+    adc_init();
+ 1c6:	0e 94 4b 04 	call	0x896	; 0x896 <adc_init>
+
+    /* Se ultimo reset foi pelo WDT (WDRF = bit 3) */
+    if (causa_reset & 0b00001000) {
+ 1ca:	c3 ff       	sbrs	r28, 3
+ 1cc:	1e c0       	rjmp	.+60     	; 0x20a <main+0x58>
+        lcd_pos(0, 0); lcd_str("Reset por WDT!");
+ 1ce:	60 e0       	ldi	r22, 0x00	; 0
+ 1d0:	80 e0       	ldi	r24, 0x00	; 0
+ 1d2:	0e 94 e4 04 	call	0x9c8	; 0x9c8 <lcd_pos>
+ 1d6:	61 ee       	ldi	r22, 0xE1	; 225
+ 1d8:	70 e0       	ldi	r23, 0x00	; 0
+ 1da:	80 e0       	ldi	r24, 0x00	; 0
+ 1dc:	0e 94 0b 04 	call	0x816	; 0x816 <lcd_str>
+        lcd_pos(1, 0); lcd_str("Reiniciado OK");
+ 1e0:	60 e0       	ldi	r22, 0x00	; 0
+ 1e2:	81 e0       	ldi	r24, 0x01	; 1
+ 1e4:	0e 94 e4 04 	call	0x9c8	; 0x9c8 <lcd_pos>
+ 1e8:	60 ef       	ldi	r22, 0xF0	; 240
+ 1ea:	70 e0       	ldi	r23, 0x00	; 0
+ 1ec:	80 e0       	ldi	r24, 0x00	; 0
+ 1ee:	0e 94 0b 04 	call	0x816	; 0x816 <lcd_str>
+ 1f2:	2f ef       	ldi	r18, 0xFF	; 255
+ 1f4:	87 ea       	ldi	r24, 0xA7	; 167
+ 1f6:	91 e6       	ldi	r25, 0x61	; 97
+ 1f8:	21 50       	subi	r18, 0x01	; 1
+ 1fa:	80 40       	sbci	r24, 0x00	; 0
+ 1fc:	90 40       	sbci	r25, 0x00	; 0
+ 1fe:	e1 f7       	brne	.-8      	; 0x1f8 <main+0x46>
+ 200:	00 c0       	rjmp	.+0      	; 0x202 <main+0x50>
+ 202:	00 00       	nop
+        _delay_ms(2000);
+        lcd_cmd(0x01);
+ 204:	81 e0       	ldi	r24, 0x01	; 1
+ 206:	0e 94 94 04 	call	0x928	; 0x928 <lcd_cmd>
+    }
+
+    lcd_pos(0, 0); lcd_str("Sist. Umidade");
+ 20a:	60 e0       	ldi	r22, 0x00	; 0
+ 20c:	80 e0       	ldi	r24, 0x00	; 0
+ 20e:	0e 94 e4 04 	call	0x9c8	; 0x9c8 <lcd_pos>
+ 212:	6e ef       	ldi	r22, 0xFE	; 254
+ 214:	70 e0       	ldi	r23, 0x00	; 0
+ 216:	80 e0       	ldi	r24, 0x00	; 0
+ 218:	0e 94 0b 04 	call	0x816	; 0x816 <lcd_str>
+    lcd_pos(1, 0); lcd_str("Iniciando...");
+ 21c:	60 e0       	ldi	r22, 0x00	; 0
+ 21e:	81 e0       	ldi	r24, 0x01	; 1
+ 220:	0e 94 e4 04 	call	0x9c8	; 0x9c8 <lcd_pos>
+ 224:	6c e0       	ldi	r22, 0x0C	; 12
+ 226:	71 e0       	ldi	r23, 0x01	; 1
+ 228:	80 e0       	ldi	r24, 0x00	; 0
+ 22a:	0e 94 0b 04 	call	0x816	; 0x816 <lcd_str>
+ 22e:	ef ef       	ldi	r30, 0xFF	; 255
+ 230:	fd e3       	ldi	r31, 0x3D	; 61
+ 232:	29 e4       	ldi	r18, 0x49	; 73
+ 234:	e1 50       	subi	r30, 0x01	; 1
+ 236:	f0 40       	sbci	r31, 0x00	; 0
+ 238:	20 40       	sbci	r18, 0x00	; 0
+ 23a:	e1 f7       	brne	.-8      	; 0x234 <main+0x82>
+ 23c:	00 c0       	rjmp	.+0      	; 0x23e <main+0x8c>
+ 23e:	00 00       	nop
+    _delay_ms(1500);
+
+    /* --- DEMONSTRACAO: MODO CAPTURA (Input Capture) --- */
+    lcd_cmd(0x01);
+ 240:	81 e0       	ldi	r24, 0x01	; 1
+ 242:	0e 94 94 04 	call	0x928	; 0x928 <lcd_cmd>
+    lcd_pos(0, 0); lcd_str("Modo Captura");
+ 246:	60 e0       	ldi	r22, 0x00	; 0
+ 248:	80 e0       	ldi	r24, 0x00	; 0
+ 24a:	0e 94 e4 04 	call	0x9c8	; 0x9c8 <lcd_pos>
+ 24e:	69 e1       	ldi	r22, 0x19	; 25
+ 250:	71 e0       	ldi	r23, 0x01	; 1
+ 252:	80 e0       	ldi	r24, 0x00	; 0
+ 254:	0e 94 0b 04 	call	0x816	; 0x816 <lcd_str>
+    lcd_pos(1, 0); lcd_str("Pressione btn");
+ 258:	60 e0       	ldi	r22, 0x00	; 0
+ 25a:	81 e0       	ldi	r24, 0x01	; 1
+ 25c:	0e 94 e4 04 	call	0x9c8	; 0x9c8 <lcd_pos>
+ 260:	66 e2       	ldi	r22, 0x26	; 38
+ 262:	71 e0       	ldi	r23, 0x01	; 1
+ 264:	80 e0       	ldi	r24, 0x00	; 0
+ 266:	0e 94 0b 04 	call	0x816	; 0x816 <lcd_str>
+
+    tc1_modo_captura();
+ 26a:	0e 94 72 04 	call	0x8e4	; 0x8e4 <tc1_modo_captura>
+    sei();
+ 26e:	78 94       	sei
+
+    for (uint16_t t = 0; t < 5000 && !captura_ok; t++)
+ 270:	80 e0       	ldi	r24, 0x00	; 0
+ 272:	90 e0       	ldi	r25, 0x00	; 0
+ 274:	07 c0       	rjmp	.+14     	; 0x284 <main+0xd2>
+ 276:	ef e9       	ldi	r30, 0x9F	; 159
+ 278:	ff e0       	ldi	r31, 0x0F	; 15
+ 27a:	31 97       	sbiw	r30, 0x01	; 1
+ 27c:	f1 f7       	brne	.-4      	; 0x27a <main+0xc8>
+ 27e:	00 c0       	rjmp	.+0      	; 0x280 <main+0xce>
+ 280:	00 00       	nop
+ 282:	01 96       	adiw	r24, 0x01	; 1
+ 284:	88 38       	cpi	r24, 0x88	; 136
+ 286:	f3 e1       	ldi	r31, 0x13	; 19
+ 288:	9f 07       	cpc	r25, r31
+ 28a:	20 f4       	brcc	.+8      	; 0x294 <main+0xe2>
+ 28c:	20 91 09 01 	lds	r18, 0x0109	; 0x800109 <captura_ok>
+ 290:	22 23       	and	r18, r18
+ 292:	89 f3       	breq	.-30     	; 0x276 <main+0xc4>
+        _delay_ms(1);
+
+    cli();
+ 294:	f8 94       	cli
+    lcd_cmd(0x01);
+ 296:	81 e0       	ldi	r24, 0x01	; 1
+ 298:	0e 94 94 04 	call	0x928	; 0x928 <lcd_cmd>
+
+    if (captura_ok) {
+ 29c:	80 91 09 01 	lds	r24, 0x0109	; 0x800109 <captura_ok>
+ 2a0:	88 23       	and	r24, r24
+ 2a2:	b1 f1       	breq	.+108    	; 0x310 <main+0x15e>
+        /* Duracao em ms: ticks / 2000 (prescaler=8, F_CPU=16MHz) */
+        uint16_t duracao_ms = captura_pulsos / 2000;
+ 2a4:	20 91 04 01 	lds	r18, 0x0104	; 0x800104 <captura_pulsos>
+ 2a8:	30 91 05 01 	lds	r19, 0x0105	; 0x800105 <captura_pulsos+0x1>
+ 2ac:	32 95       	swap	r19
+ 2ae:	22 95       	swap	r18
+ 2b0:	2f 70       	andi	r18, 0x0F	; 15
+ 2b2:	23 27       	eor	r18, r19
+ 2b4:	3f 70       	andi	r19, 0x0F	; 15
+ 2b6:	23 27       	eor	r18, r19
+ 2b8:	a3 e6       	ldi	r26, 0x63	; 99
+ 2ba:	b0 e1       	ldi	r27, 0x10	; 16
+ 2bc:	0e 94 b2 04 	call	0x964	; 0x964 <__umulhisi3>
+ 2c0:	ec 01       	movw	r28, r24
+ 2c2:	d6 95       	lsr	r29
+ 2c4:	c7 95       	ror	r28
+ 2c6:	d6 95       	lsr	r29
+ 2c8:	c7 95       	ror	r28
+ 2ca:	d6 95       	lsr	r29
+ 2cc:	c7 95       	ror	r28
+        lcd_pos(0, 0); lcd_str("Pulso:");  lcd_num(captura_pulsos);
+ 2ce:	60 e0       	ldi	r22, 0x00	; 0
+ 2d0:	80 e0       	ldi	r24, 0x00	; 0
+ 2d2:	0e 94 e4 04 	call	0x9c8	; 0x9c8 <lcd_pos>
+ 2d6:	64 e3       	ldi	r22, 0x34	; 52
+ 2d8:	71 e0       	ldi	r23, 0x01	; 1
+ 2da:	80 e0       	ldi	r24, 0x00	; 0
+ 2dc:	0e 94 0b 04 	call	0x816	; 0x816 <lcd_str>
+ 2e0:	80 91 04 01 	lds	r24, 0x0104	; 0x800104 <captura_pulsos>
+ 2e4:	90 91 05 01 	lds	r25, 0x0105	; 0x800105 <captura_pulsos+0x1>
+ 2e8:	0e 94 92 02 	call	0x524	; 0x524 <lcd_num>
+        lcd_pos(1, 0); lcd_str("Duracao:"); lcd_num(duracao_ms); lcd_str("ms");
+ 2ec:	60 e0       	ldi	r22, 0x00	; 0
+ 2ee:	81 e0       	ldi	r24, 0x01	; 1
+ 2f0:	0e 94 e4 04 	call	0x9c8	; 0x9c8 <lcd_pos>
+ 2f4:	6b e3       	ldi	r22, 0x3B	; 59
+ 2f6:	71 e0       	ldi	r23, 0x01	; 1
+ 2f8:	80 e0       	ldi	r24, 0x00	; 0
+ 2fa:	0e 94 0b 04 	call	0x816	; 0x816 <lcd_str>
+ 2fe:	ce 01       	movw	r24, r28
+ 300:	0e 94 92 02 	call	0x524	; 0x524 <lcd_num>
+ 304:	64 e4       	ldi	r22, 0x44	; 68
+ 306:	71 e0       	ldi	r23, 0x01	; 1
+ 308:	80 e0       	ldi	r24, 0x00	; 0
+ 30a:	0e 94 0b 04 	call	0x816	; 0x816 <lcd_str>
+ 30e:	12 c0       	rjmp	.+36     	; 0x334 <main+0x182>
+    } else {
+        lcd_pos(0, 0); lcd_str("Captura: sem");
+ 310:	60 e0       	ldi	r22, 0x00	; 0
+ 312:	80 e0       	ldi	r24, 0x00	; 0
+ 314:	0e 94 e4 04 	call	0x9c8	; 0x9c8 <lcd_pos>
+ 318:	67 e4       	ldi	r22, 0x47	; 71
+ 31a:	71 e0       	ldi	r23, 0x01	; 1
+ 31c:	80 e0       	ldi	r24, 0x00	; 0
+ 31e:	0e 94 0b 04 	call	0x816	; 0x816 <lcd_str>
+        lcd_pos(1, 0); lcd_str("sinal (timeout)");
+ 322:	60 e0       	ldi	r22, 0x00	; 0
+ 324:	81 e0       	ldi	r24, 0x01	; 1
+ 326:	0e 94 e4 04 	call	0x9c8	; 0x9c8 <lcd_pos>
+ 32a:	64 e5       	ldi	r22, 0x54	; 84
+ 32c:	71 e0       	ldi	r23, 0x01	; 1
+ 32e:	80 e0       	ldi	r24, 0x00	; 0
+ 330:	0e 94 0b 04 	call	0x816	; 0x816 <lcd_str>
+ 334:	2f ef       	ldi	r18, 0xFF	; 255
+ 336:	87 ea       	ldi	r24, 0xA7	; 167
+ 338:	91 e6       	ldi	r25, 0x61	; 97
+ 33a:	21 50       	subi	r18, 0x01	; 1
+ 33c:	80 40       	sbci	r24, 0x00	; 0
+ 33e:	90 40       	sbci	r25, 0x00	; 0
+ 340:	e1 f7       	brne	.-8      	; 0x33a <main+0x188>
+ 342:	00 c0       	rjmp	.+0      	; 0x344 <main+0x192>
+ 344:	00 00       	nop
+    }
+    _delay_ms(2000);
+
+    /* --- OPERACAO PRINCIPAL: MODO CTC + WATCHDOG --- */
+    tc1_modo_ctc();
+ 346:	0e 94 21 04 	call	0x842	; 0x842 <tc1_modo_ctc>
+    wdt_iniciar();
+ 34a:	0e 94 ce 04 	call	0x99c	; 0x99c <wdt_iniciar>
+    sei();  /* reabilita interrupcoes para ISR do Timer1 voltar a atualizar o ADC */
+ 34e:	78 94       	sei
+
+    lcd_cmd(0x01);
+ 350:	81 e0       	ldi	r24, 0x01	; 1
+ 352:	0e 94 94 04 	call	0x928	; 0x928 <lcd_cmd>
+    lcd_pos(0, 0);
+ 356:	60 e0       	ldi	r22, 0x00	; 0
+ 358:	80 e0       	ldi	r24, 0x00	; 0
+ 35a:	0e 94 e4 04 	call	0x9c8	; 0x9c8 <lcd_pos>
+    lcd_str("Umidade:");
+ 35e:	64 e6       	ldi	r22, 0x64	; 100
+ 360:	71 e0       	ldi	r23, 0x01	; 1
+ 362:	80 e0       	ldi	r24, 0x00	; 0
+ 364:	0e 94 0b 04 	call	0x816	; 0x816 <lcd_str>
+/* ======================== MAIN =================================== */
+
+int main(void)
+{
+    uint8_t causa_reset = MCUSR;
+    uint8_t fallback_poll = 0;
+ 368:	c0 e0       	ldi	r28, 0x00	; 0
+    lcd_cmd(0x01);
+    lcd_pos(0, 0);
+    lcd_str("Umidade:");
+
+    while (1) {
+        __asm__ __volatile__("wdr");   /* alimenta o watchdog */
+ 36a:	a8 95       	wdr
+
+        /* Botao de panico: PINB & 0b00000001 testa PB0 (0=pressionado) */
+        if (!(PINB & 0b00000001)) {
+ 36c:	18 99       	sbic	0x03, 0	; 3
+ 36e:	21 c0       	rjmp	.+66     	; 0x3b2 <main+0x200>
+ 370:	ef ef       	ldi	r30, 0xFF	; 255
+ 372:	f0 e7       	ldi	r31, 0x70	; 112
+ 374:	22 e0       	ldi	r18, 0x02	; 2
+ 376:	e1 50       	subi	r30, 0x01	; 1
+ 378:	f0 40       	sbci	r31, 0x00	; 0
+ 37a:	20 40       	sbci	r18, 0x00	; 0
+ 37c:	e1 f7       	brne	.-8      	; 0x376 <main+0x1c4>
+ 37e:	00 c0       	rjmp	.+0      	; 0x380 <main+0x1ce>
+ 380:	00 00       	nop
+            _delay_ms(50);  /* debounce */
+            if (!(PINB & 0b00000001)) {
+ 382:	18 99       	sbic	0x03, 0	; 3
+ 384:	16 c0       	rjmp	.+44     	; 0x3b2 <main+0x200>
+                lcd_cmd(0x01);
+ 386:	81 e0       	ldi	r24, 0x01	; 1
+ 388:	0e 94 94 04 	call	0x928	; 0x928 <lcd_cmd>
+                lcd_pos(0, 0); lcd_str("!! PANICO !!");
+ 38c:	60 e0       	ldi	r22, 0x00	; 0
+ 38e:	80 e0       	ldi	r24, 0x00	; 0
+ 390:	0e 94 e4 04 	call	0x9c8	; 0x9c8 <lcd_pos>
+ 394:	6d e6       	ldi	r22, 0x6D	; 109
+ 396:	71 e0       	ldi	r23, 0x01	; 1
+ 398:	80 e0       	ldi	r24, 0x00	; 0
+ 39a:	0e 94 0b 04 	call	0x816	; 0x816 <lcd_str>
+                lcd_pos(1, 0); lcd_str("Sist. travou!");
+ 39e:	60 e0       	ldi	r22, 0x00	; 0
+ 3a0:	81 e0       	ldi	r24, 0x01	; 1
+ 3a2:	0e 94 e4 04 	call	0x9c8	; 0x9c8 <lcd_pos>
+ 3a6:	6a e7       	ldi	r22, 0x7A	; 122
+ 3a8:	71 e0       	ldi	r23, 0x01	; 1
+ 3aa:	80 e0       	ldi	r24, 0x00	; 0
+ 3ac:	0e 94 0b 04 	call	0x816	; 0x816 <lcd_str>
+ 3b0:	ff cf       	rjmp	.-2      	; 0x3b0 <main+0x1fe>
+                while (1);  /* loop infinito ? WDT vai resetar */
+            }
+        }
+
+        if (flag_atualizar) {
+ 3b2:	80 91 0b 01 	lds	r24, 0x010B	; 0x80010b <flag_atualizar>
+ 3b6:	88 23       	and	r24, r24
+ 3b8:	09 f4       	brne	.+2      	; 0x3bc <main+0x20a>
+ 3ba:	75 c0       	rjmp	.+234    	; 0x4a6 <__EEPROM_REGION_LENGTH__+0xa6>
+            flag_atualizar = 0;
+ 3bc:	10 92 0b 01 	sts	0x010B, r1	; 0x80010b <flag_atualizar>
+            valor_adc = adc_read();  /* le o ADC aqui no loop principal */
+ 3c0:	0e 94 5f 04 	call	0x8be	; 0x8be <adc_read>
+ 3c4:	90 93 07 01 	sts	0x0107, r25	; 0x800107 <valor_adc+0x1>
+ 3c8:	80 93 06 01 	sts	0x0106, r24	; 0x800106 <valor_adc>
+            uint8_t umidade = (uint8_t)((valor_adc * 100UL) / 1023);
+ 3cc:	20 91 06 01 	lds	r18, 0x0106	; 0x800106 <valor_adc>
+ 3d0:	30 91 07 01 	lds	r19, 0x0107	; 0x800107 <valor_adc+0x1>
+ 3d4:	a4 e6       	ldi	r26, 0x64	; 100
+ 3d6:	b0 e0       	ldi	r27, 0x00	; 0
+ 3d8:	0e 94 b2 04 	call	0x964	; 0x964 <__umulhisi3>
+ 3dc:	2f ef       	ldi	r18, 0xFF	; 255
+ 3de:	33 e0       	ldi	r19, 0x03	; 3
+ 3e0:	40 e0       	ldi	r20, 0x00	; 0
+ 3e2:	50 e0       	ldi	r21, 0x00	; 0
+ 3e4:	0e 94 b6 03 	call	0x76c	; 0x76c <__udivmodsi4>
+ 3e8:	12 2f       	mov	r17, r18
+ 3ea:	d2 2f       	mov	r29, r18
+
+            lcd_pos(0, 9);
+ 3ec:	69 e0       	ldi	r22, 0x09	; 9
+ 3ee:	80 e0       	ldi	r24, 0x00	; 0
+ 3f0:	0e 94 e4 04 	call	0x9c8	; 0x9c8 <lcd_pos>
+            if (umidade < 10)  lcd_char(' ');
+ 3f4:	1a 30       	cpi	r17, 0x0A	; 10
+ 3f6:	18 f4       	brcc	.+6      	; 0x3fe <main+0x24c>
+ 3f8:	80 e2       	ldi	r24, 0x20	; 32
+ 3fa:	0e 94 f6 04 	call	0x9ec	; 0x9ec <lcd_char>
+            if (umidade < 100) lcd_char(' ');
+ 3fe:	d4 36       	cpi	r29, 0x64	; 100
+ 400:	18 f4       	brcc	.+6      	; 0x408 <__EEPROM_REGION_LENGTH__+0x8>
+ 402:	80 e2       	ldi	r24, 0x20	; 32
+ 404:	0e 94 f6 04 	call	0x9ec	; 0x9ec <lcd_char>
+            lcd_num(umidade);
+ 408:	81 2f       	mov	r24, r17
+ 40a:	90 e0       	ldi	r25, 0x00	; 0
+ 40c:	0e 94 92 02 	call	0x524	; 0x524 <lcd_num>
+            lcd_char('%');
+ 410:	85 e2       	ldi	r24, 0x25	; 37
+ 412:	0e 94 f6 04 	call	0x9ec	; 0x9ec <lcd_char>
+
+            /* Debug: mostra valor bruto do ADC na linha 1 */
+            lcd_pos(1, 0);
+ 416:	60 e0       	ldi	r22, 0x00	; 0
+ 418:	81 e0       	ldi	r24, 0x01	; 1
+ 41a:	0e 94 e4 04 	call	0x9c8	; 0x9c8 <lcd_pos>
+            lcd_str("ADC:");
+ 41e:	68 e8       	ldi	r22, 0x88	; 136
+ 420:	71 e0       	ldi	r23, 0x01	; 1
+ 422:	80 e0       	ldi	r24, 0x00	; 0
+ 424:	0e 94 0b 04 	call	0x816	; 0x816 <lcd_str>
+            lcd_num(valor_adc);
+ 428:	80 91 06 01 	lds	r24, 0x0106	; 0x800106 <valor_adc>
+ 42c:	90 91 07 01 	lds	r25, 0x0107	; 0x800107 <valor_adc+0x1>
+ 430:	0e 94 92 02 	call	0x524	; 0x524 <lcd_num>
+            lcd_str("     ");
+ 434:	6d e8       	ldi	r22, 0x8D	; 141
+ 436:	71 e0       	ldi	r23, 0x01	; 1
+ 438:	80 e0       	ldi	r24, 0x00	; 0
+ 43a:	0e 94 0b 04 	call	0x816	; 0x816 <lcd_str>
+
+            if (umidade > LIMIAR_UMIDADE) {
+ 43e:	d7 34       	cpi	r29, 0x47	; 71
+ 440:	c0 f0       	brcs	.+48     	; 0x472 <__EEPROM_REGION_LENGTH__+0x72>
+                /* ALARME: LED vermelho ON, LED verde OFF */
+                PORTB = PORTB | 0b00001000;    /* liga PB3 (LED vermelho) */
+ 442:	85 b1       	in	r24, 0x05	; 5
+ 444:	88 60       	ori	r24, 0x08	; 8
+ 446:	85 b9       	out	0x05, r24	; 5
+                PORTB = PORTB & 0b11111011;    /* desliga PB2 (LED verde) */
+ 448:	85 b1       	in	r24, 0x05	; 5
+ 44a:	8b 7f       	andi	r24, 0xFB	; 251
+ 44c:	85 b9       	out	0x05, r24	; 5
+
+                lcd_pos(1, 0); lcd_str("ALARME! Alta  ");
+ 44e:	60 e0       	ldi	r22, 0x00	; 0
+ 450:	81 e0       	ldi	r24, 0x01	; 1
+ 452:	0e 94 e4 04 	call	0x9c8	; 0x9c8 <lcd_pos>
+ 456:	63 e9       	ldi	r22, 0x93	; 147
+ 458:	71 e0       	ldi	r23, 0x01	; 1
+ 45a:	80 e0       	ldi	r24, 0x00	; 0
+ 45c:	0e 94 0b 04 	call	0x816	; 0x816 <lcd_str>
+
+                if (modo_tc1 != 1) {
+ 460:	80 91 0a 01 	lds	r24, 0x010A	; 0x80010a <modo_tc1>
+ 464:	81 30       	cpi	r24, 0x01	; 1
+ 466:	f9 f0       	breq	.+62     	; 0x4a6 <__EEPROM_REGION_LENGTH__+0xa6>
+                    cli(); tc1_modo_normal(); sei();
+ 468:	f8 94       	cli
+ 46a:	0e 94 36 04 	call	0x86c	; 0x86c <tc1_modo_normal>
+ 46e:	78 94       	sei
+ 470:	1a c0       	rjmp	.+52     	; 0x4a6 <__EEPROM_REGION_LENGTH__+0xa6>
+                }
+            } else {
+                /* NORMAL: LED verde ON, LED vermelho OFF, buzzer OFF */
+                PORTB = PORTB | 0b00000100;    /* liga PB2 (LED verde) */
+ 472:	85 b1       	in	r24, 0x05	; 5
+ 474:	84 60       	ori	r24, 0x04	; 4
+ 476:	85 b9       	out	0x05, r24	; 5
+                PORTB = PORTB & 0b11110111;    /* desliga PB3 (LED vermelho) */
+ 478:	85 b1       	in	r24, 0x05	; 5
+ 47a:	87 7f       	andi	r24, 0xF7	; 247
+ 47c:	85 b9       	out	0x05, r24	; 5
+                PORTB = PORTB & 0b11111101;    /* desliga PB1 (buzzer) */
+ 47e:	85 b1       	in	r24, 0x05	; 5
+ 480:	8d 7f       	andi	r24, 0xFD	; 253
+ 482:	85 b9       	out	0x05, r24	; 5
+
+                lcd_pos(1, 0); lcd_str("Normal        ");
+ 484:	60 e0       	ldi	r22, 0x00	; 0
+ 486:	81 e0       	ldi	r24, 0x01	; 1
+ 488:	0e 94 e4 04 	call	0x9c8	; 0x9c8 <lcd_pos>
+ 48c:	62 ea       	ldi	r22, 0xA2	; 162
+ 48e:	71 e0       	ldi	r23, 0x01	; 1
+ 490:	80 e0       	ldi	r24, 0x00	; 0
+ 492:	0e 94 0b 04 	call	0x816	; 0x816 <lcd_str>
+
+                if (modo_tc1 != 0) {
+ 496:	80 91 0a 01 	lds	r24, 0x010A	; 0x80010a <modo_tc1>
+ 49a:	88 23       	and	r24, r24
+ 49c:	21 f0       	breq	.+8      	; 0x4a6 <__EEPROM_REGION_LENGTH__+0xa6>
+                    cli(); tc1_modo_ctc(); sei();
+ 49e:	f8 94       	cli
+ 4a0:	0e 94 21 04 	call	0x842	; 0x842 <tc1_modo_ctc>
+ 4a4:	78 94       	sei
+
+        /*
+         * Fallback para SimulIDE: se a ISR do CTC nao disparar,
+         * ainda assim atualiza ADC periodicamente no modo CTC.
+         */
+        if ((modo_tc1 == 0) && (flag_atualizar == 0)) {
+ 4a6:	80 91 0a 01 	lds	r24, 0x010A	; 0x80010a <modo_tc1>
+ 4aa:	81 11       	cpse	r24, r1
+ 4ac:	12 c0       	rjmp	.+36     	; 0x4d2 <__EEPROM_REGION_LENGTH__+0xd2>
+ 4ae:	80 91 0b 01 	lds	r24, 0x010B	; 0x80010b <flag_atualizar>
+ 4b2:	81 11       	cpse	r24, r1
+ 4b4:	10 c0       	rjmp	.+32     	; 0x4d6 <__EEPROM_REGION_LENGTH__+0xd6>
+ 4b6:	8f e3       	ldi	r24, 0x3F	; 63
+ 4b8:	9c e9       	ldi	r25, 0x9C	; 156
+ 4ba:	01 97       	sbiw	r24, 0x01	; 1
+ 4bc:	f1 f7       	brne	.-4      	; 0x4ba <__EEPROM_REGION_LENGTH__+0xba>
+ 4be:	00 c0       	rjmp	.+0      	; 0x4c0 <__EEPROM_REGION_LENGTH__+0xc0>
+ 4c0:	00 00       	nop
+            _delay_ms(10);
+            if (++fallback_poll >= 10) {   /* ~100 ms */
+ 4c2:	cf 5f       	subi	r28, 0xFF	; 255
+ 4c4:	ca 30       	cpi	r28, 0x0A	; 10
+ 4c6:	40 f0       	brcs	.+16     	; 0x4d8 <__EEPROM_REGION_LENGTH__+0xd8>
+                fallback_poll = 0;
+                flag_atualizar = 1;
+ 4c8:	81 e0       	ldi	r24, 0x01	; 1
+ 4ca:	80 93 0b 01 	sts	0x010B, r24	; 0x80010b <flag_atualizar>
+         * ainda assim atualiza ADC periodicamente no modo CTC.
+         */
+        if ((modo_tc1 == 0) && (flag_atualizar == 0)) {
+            _delay_ms(10);
+            if (++fallback_poll >= 10) {   /* ~100 ms */
+                fallback_poll = 0;
+ 4ce:	c0 e0       	ldi	r28, 0x00	; 0
+ 4d0:	03 c0       	rjmp	.+6      	; 0x4d8 <__EEPROM_REGION_LENGTH__+0xd8>
+                flag_atualizar = 1;
+            }
+        } else {
+            fallback_poll = 0;
+ 4d2:	c0 e0       	ldi	r28, 0x00	; 0
+ 4d4:	01 c0       	rjmp	.+2      	; 0x4d8 <__EEPROM_REGION_LENGTH__+0xd8>
+ 4d6:	c0 e0       	ldi	r28, 0x00	; 0
+        }
+
+        /* No Modo Normal, le ADC manualmente a cada ~1s (ISR CTC inativa) */
+        if (modo_tc1 == 1) {
+ 4d8:	80 91 0a 01 	lds	r24, 0x010A	; 0x80010a <modo_tc1>
+ 4dc:	81 30       	cpi	r24, 0x01	; 1
+ 4de:	09 f0       	breq	.+2      	; 0x4e2 <__EEPROM_REGION_LENGTH__+0xe2>
+ 4e0:	44 cf       	rjmp	.-376    	; 0x36a <main+0x1b8>
+ 4e2:	ef e9       	ldi	r30, 0x9F	; 159
+ 4e4:	ff e0       	ldi	r31, 0x0F	; 15
+ 4e6:	31 97       	sbiw	r30, 0x01	; 1
+ 4e8:	f1 f7       	brne	.-4      	; 0x4e6 <__EEPROM_REGION_LENGTH__+0xe6>
+ 4ea:	00 c0       	rjmp	.+0      	; 0x4ec <__EEPROM_REGION_LENGTH__+0xec>
+ 4ec:	00 00       	nop
+            _delay_ms(1);
+            if (++cnt_manual >= 1000) {
+ 4ee:	80 91 02 01 	lds	r24, 0x0102	; 0x800102 <cnt_manual>
+ 4f2:	90 91 03 01 	lds	r25, 0x0103	; 0x800103 <cnt_manual+0x1>
+ 4f6:	01 96       	adiw	r24, 0x01	; 1
+ 4f8:	90 93 03 01 	sts	0x0103, r25	; 0x800103 <cnt_manual+0x1>
+ 4fc:	80 93 02 01 	sts	0x0102, r24	; 0x800102 <cnt_manual>
+ 500:	88 3e       	cpi	r24, 0xE8	; 232
+ 502:	93 40       	sbci	r25, 0x03	; 3
+ 504:	08 f4       	brcc	.+2      	; 0x508 <__EEPROM_REGION_LENGTH__+0x108>
+ 506:	31 cf       	rjmp	.-414    	; 0x36a <main+0x1b8>
+                cnt_manual = 0;
+ 508:	10 92 03 01 	sts	0x0103, r1	; 0x800103 <cnt_manual+0x1>
+ 50c:	10 92 02 01 	sts	0x0102, r1	; 0x800102 <cnt_manual>
+                valor_adc = adc_read();
+ 510:	0e 94 5f 04 	call	0x8be	; 0x8be <adc_read>
+ 514:	90 93 07 01 	sts	0x0107, r25	; 0x800107 <valor_adc+0x1>
+ 518:	80 93 06 01 	sts	0x0106, r24	; 0x800106 <valor_adc>
+                flag_atualizar = 1;
+ 51c:	81 e0       	ldi	r24, 0x01	; 1
+ 51e:	80 93 0b 01 	sts	0x010B, r24	; 0x80010b <flag_atualizar>
+ 522:	23 cf       	rjmp	.-442    	; 0x36a <main+0x1b8>
+
+Disassembly of section .text.libgcc.div:
+
+0000076c <__udivmodsi4>:
+ 76c:	a1 e2       	ldi	r26, 0x21	; 33
+ 76e:	1a 2e       	mov	r1, r26
+ 770:	aa 1b       	sub	r26, r26
+ 772:	bb 1b       	sub	r27, r27
+ 774:	fd 01       	movw	r30, r26
+ 776:	0d c0       	rjmp	.+26     	; 0x792 <__udivmodsi4_ep>
+
+00000778 <__udivmodsi4_loop>:
+ 778:	aa 1f       	adc	r26, r26
+ 77a:	bb 1f       	adc	r27, r27
+ 77c:	ee 1f       	adc	r30, r30
+ 77e:	ff 1f       	adc	r31, r31
+ 780:	a2 17       	cp	r26, r18
+ 782:	b3 07       	cpc	r27, r19
+ 784:	e4 07       	cpc	r30, r20
+ 786:	f5 07       	cpc	r31, r21
+ 788:	20 f0       	brcs	.+8      	; 0x792 <__udivmodsi4_ep>
+ 78a:	a2 1b       	sub	r26, r18
+ 78c:	b3 0b       	sbc	r27, r19
+ 78e:	e4 0b       	sbc	r30, r20
+ 790:	f5 0b       	sbc	r31, r21
+
+00000792 <__udivmodsi4_ep>:
+ 792:	66 1f       	adc	r22, r22
+ 794:	77 1f       	adc	r23, r23
+ 796:	88 1f       	adc	r24, r24
+ 798:	99 1f       	adc	r25, r25
+ 79a:	1a 94       	dec	r1
+ 79c:	69 f7       	brne	.-38     	; 0x778 <__udivmodsi4_loop>
+ 79e:	60 95       	com	r22
+ 7a0:	70 95       	com	r23
+ 7a2:	80 95       	com	r24
+ 7a4:	90 95       	com	r25
+ 7a6:	9b 01       	movw	r18, r22
+ 7a8:	ac 01       	movw	r20, r24
+ 7aa:	bd 01       	movw	r22, r26
+ 7ac:	cf 01       	movw	r24, r30
+ 7ae:	08 95       	ret
+
+Disassembly of section .text.libgcc.mul:
+
+00000964 <__umulhisi3>:
+ 964:	a2 9f       	mul	r26, r18
+ 966:	b0 01       	movw	r22, r0
+ 968:	b3 9f       	mul	r27, r19
+ 96a:	c0 01       	movw	r24, r0
+ 96c:	a3 9f       	mul	r26, r19
+ 96e:	70 0d       	add	r23, r0
+ 970:	81 1d       	adc	r24, r1
+ 972:	11 24       	eor	r1, r1
+ 974:	91 1d       	adc	r25, r1
+ 976:	b2 9f       	mul	r27, r18
+ 978:	70 0d       	add	r23, r0
+ 97a:	81 1d       	adc	r24, r1
+ 97c:	11 24       	eor	r1, r1
+ 97e:	91 1d       	adc	r25, r1
+ 980:	08 95       	ret
+
+Disassembly of section .text.__dummy_fini:
+
+000009fc <_fini>:
+ 9fc:	08 95       	ret
+
+Disassembly of section .text.__dummy_funcs_on_exit:
+
+000009fe <__funcs_on_exit>:
+ 9fe:	08 95       	ret
+
+Disassembly of section .text.__dummy_simulator_exit:
+
+00000a00 <__simulator_exit>:
+ a00:	08 95       	ret
+
+Disassembly of section .text.exit:
+
+000009b2 <exit>:
+ 9b2:	ec 01       	movw	r28, r24
+ 9b4:	0e 94 ff 04 	call	0x9fe	; 0x9fe <__funcs_on_exit>
+ 9b8:	0e 94 fe 04 	call	0x9fc	; 0x9fc <_fini>
+ 9bc:	ce 01       	movw	r24, r28
+ 9be:	0e 94 00 05 	call	0xa00	; 0xa00 <__simulator_exit>
+ 9c2:	ce 01       	movw	r24, r28
+ 9c4:	0e 94 fc 04 	call	0x9f8	; 0x9f8 <_Exit>
+
+Disassembly of section .text._Exit:
+
+000009f8 <_Exit>:
+ 9f8:	0e 94 5f 00 	call	0xbe	; 0xbe <_exit>

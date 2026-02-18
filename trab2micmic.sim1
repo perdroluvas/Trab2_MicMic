@@ -1,0 +1,83 @@
+<circuit version="1.1.0-SR1" rev="2005" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="0" >
+
+<item itemtype="Led" CircId="Led-1" mainComp="false" Show_id="false" Show_Val="false" Pos="-68,12" rotation="720" hflip="1" vflip="1" label="Led-1" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Red" Grounded="false" Threshold="1.8 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Led" CircId="Led-2" mainComp="false" Show_id="false" Show_Val="false" Pos="-68,-12" rotation="720" hflip="1" vflip="1" label="Led-2" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Green" Grounded="false" Threshold="3.5 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Resistor" CircId="Resistor-5" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-120,-12" rotation="0" hflip="1" vflip="1" label="Resistor-5" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="Resistor" CircId="Resistor-6" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-120,12" rotation="0" hflip="1" vflip="1" label="Resistor-6" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="MCU" CircId="mega328-9" mainComp="false" Show_id="true" Show_Val="false" Pos="-244,-36" rotation="0" hflip="1" vflip="1" label="mega328-9" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" Frequency="16 MHz" Program="../../../Documents/Atmel Studio/7.0/projeto/projeto/Debug/projeto.hex" Auto_Load="false" saveEepr="true" Logic_Symbol="true" Rst_enabled="false" Ext_Osc="true" Wdt_enabled="true" Clk_Out="false" MainMcu="true" SerialMon="-1" />
+
+<item itemtype="Potentiometer" CircId="Potentiometer-10" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-96,60" rotation="0" hflip="1" vflip="1" label="Potentiometer-10" idLabPos="-16,-40" labelrot="0" valLabPos="15,-20" valLabRot="0" Resistance="10 kΩ" Value_Ohm="6450 Ω" Slider="false" Scale="1" />
+
+<item itemtype="Hd44780" CircId="Hd44780-11" mainComp="false" Show_id="true" Show_Val="false" Pos="-300,-172" rotation="900" hflip="-1" vflip="-1" label="Hd44780-11" idLabPos="70,-82" labelrot="0" valLabPos="-16,20" valLabRot="0" Rows="2" Cols="16" />
+
+<item itemtype="Push" CircId="Push-12" mainComp="false" Show_id="false" Show_Val="false" Pos="-140,-128" rotation="0" hflip="1" vflip="1" label="Push-12" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" Poles="1" />
+
+<item itemtype="Ground" CircId="Ground-13" mainComp="false" Show_id="false" Show_Val="false" Pos="-224,-120" rotation="0" hflip="1" vflip="1" label="Ground-13" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="AudioOut" CircId="AudioOut-14" mainComp="false" Show_id="false" Show_Val="false" Pos="44,-12" rotation="0" hflip="1" vflip="1" label="AudioOut-14" idLabPos="-20,-36" labelrot="0" valLabPos="-16,20" valLabRot="0" Buzzer="false" Impedance="8 Ω" Frequency="1 kHz" />
+
+<item itemtype="Ground" CircId="Ground-15" mainComp="false" Show_id="false" Show_Val="false" Pos="20,52" rotation="0" hflip="1" vflip="1" label="Ground-15" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Ground" CircId="Ground-16" mainComp="false" Show_id="false" Show_Val="false" Pos="-28,52" rotation="0" hflip="1" vflip="1" label="Ground-16" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Rail" CircId="Rail-19" mainComp="false" ShowProp="Voltage" Show_id="false" Show_Val="true" Pos="-344,44" rotation="360" hflip="1" vflip="1" label="Rail-19" idLabPos="-5,-10" labelrot="-90" valLabPos="-14.2092,6.3156" valLabRot="-90" Voltage="5 V" />
+
+<item itemtype="Ground" CircId="Ground-28" mainComp="false" Show_id="false" Show_Val="false" Pos="-280,-60" rotation="0" hflip="1" vflip="1" label="Ground-28" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Rail" CircId="Rail-31" mainComp="false" ShowProp="Voltage" Show_id="false" Show_Val="true" Pos="-120,40" rotation="810" hflip="1" vflip="1" label="Rail-31" idLabPos="-5,-10" labelrot="-90" valLabPos="-14.2092,6.3156" valLabRot="-90" Voltage="5 V" />
+
+<item itemtype="Ground" CircId="Ground-32" mainComp="false" Show_id="false" Show_Val="false" Pos="-60,104" rotation="360" hflip="1" vflip="1" label="Ground-32" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Ground" CircId="Ground-33" mainComp="false" Show_id="false" Show_Val="false" Pos="-344,76" rotation="90" hflip="1" vflip="1" label="Ground-33" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Ground" CircId="Ground-36" mainComp="false" Show_id="false" Show_Val="false" Pos="-8,52" rotation="0" hflip="1" vflip="1" label="Ground-36" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Connector" uid="Connector-1" startpinid="Hd44780-11-dataPin5" endpinid="mega328-9-PORTD5" pointList="-428,-100,-252,-100,-252,12" />
+
+<item itemtype="Connector" uid="Connector-2" startpinid="Hd44780-11-dataPin6" endpinid="mega328-9-PORTD6" pointList="-420,-100,-252,-100,-252,20" />
+
+<item itemtype="Connector" uid="Connector-3" startpinid="Hd44780-11-dataPin7" endpinid="mega328-9-PORTD7" pointList="-412,-100,-252,-100,-252,28" />
+
+<item itemtype="Connector" uid="Connector-4" startpinid="Ground-13-Gnd" endpinid="Push-12-pinP0" pointList="-224,-136,-164,-136,-164,-128,-156,-128" />
+
+<item itemtype="Connector" uid="Connector-9" startpinid="AudioOut-14-rPin" endpinid="Ground-15-Gnd" pointList="28,-12,20,-12,20,36" />
+
+<item itemtype="Connector" uid="Connector-10" startpinid="AudioOut-14-lPin" endpinid="mega328-9-PORTB1" pointList="28,-20,-16,-20,-16,-28,-104,-28,-104,-20,-196,-20" />
+
+<item itemtype="Connector" uid="Connector-11" startpinid="mega328-9-PORTB2" endpinid="Resistor-5-lPin" pointList="-196,-12,-136,-12" />
+
+<item itemtype="Connector" uid="Connector-12" startpinid="mega328-9-PORTB3" endpinid="Resistor-6-lPin" pointList="-196,-4,-140,-4,-140,12,-136,12" />
+
+<item itemtype="Connector" uid="Connector-22" startpinid="Hd44780-11-dataPin4" endpinid="mega328-9-PORTD4" pointList="-436,-100,-252,-100,-252,4" />
+
+<item itemtype="Connector" uid="Connector-47" startpinid="Hd44780-11-PinEn" endpinid="mega328-9-PORTC3" pointList="-476,-100,-476,160,-148,160,-148,68,-196,68" />
+
+<item itemtype="Connector" uid="Connector-49" startpinid="mega328-9-PORTC0" endpinid="Potentiometer-10-PinM" pointList="-196,44,-132,44,-132,108,-96,108,-96,76" />
+
+<item itemtype="Connector" uid="Connector-48" startpinid="Hd44780-11-PinRS" endpinid="mega328-9-PORTC2" pointList="-492,-100,-492,156,-172,156,-172,60,-196,60" />
+
+<item itemtype="Connector" uid="Connector-56" startpinid="Hd44780-11-PinRW" endpinid="Ground-28-Gnd" pointList="-484,-100,-280,-100,-280,-76" />
+
+<item itemtype="Connector" uid="Connector-57" startpinid="mega328-9-PORTB0" endpinid="Push-12-switch0pinN" pointList="-196,-28,-108,-28,-108,-128,-124,-128" />
+
+<item itemtype="Connector" uid="Connector-60" startpinid="Ground-32-Gnd" endpinid="Potentiometer-10-PinB" pointList="-60,88,-60,60,-80,60" />
+
+<item itemtype="Connector" uid="Connector-61" startpinid="Rail-31-outnod" endpinid="Potentiometer-10-PinA" pointList="-120,56,-120,60,-112,60" />
+
+<item itemtype="Connector" uid="Connector-63" startpinid="Rail-19-outnod" endpinid="mega328-9-PORTV1" pointList="-328,44,-252,44" />
+
+<item itemtype="Connector" uid="Connector-64" startpinid="Ground-33-Gnd" endpinid="mega328-9-PORTV0" pointList="-328,76,-260,76,-260,52,-252,52" />
+
+<item itemtype="Connector" uid="Connector-74" startpinid="Resistor-6-rPin" endpinid="Led-1-lPin" pointList="-104,12,-84,12" />
+
+<item itemtype="Connector" uid="Connector-75" startpinid="Led-1-rPin" endpinid="Ground-16-Gnd" pointList="-52,12,-28,12,-28,36" />
+
+<item itemtype="Connector" uid="Connector-76" startpinid="Resistor-5-rPin" endpinid="Led-2-lPin" pointList="-104,-12,-84,-12" />
+
+<item itemtype="Connector" uid="Connector-78" startpinid="Led-2-rPin" endpinid="Ground-36-Gnd" pointList="-52,-12,-8,-12,-8,36" />
+
+</circuit>
